@@ -1,0 +1,14 @@
+C:\Users\Egzamin\Desktop\Anagram\Anagram\bin\Debug\net10.0\Anagram.exe
+C:\Users\Egzamin\Desktop\Anagram\Anagram\bin\Debug\net10.0\Anagram.deps.json
+C:\Users\Egzamin\Desktop\Anagram\Anagram\bin\Debug\net10.0\Anagram.runtimeconfig.json
+C:\Users\Egzamin\Desktop\Anagram\Anagram\bin\Debug\net10.0\Anagram.dll
+C:\Users\Egzamin\Desktop\Anagram\Anagram\bin\Debug\net10.0\Anagram.pdb
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.AssemblyInfoInputs.cache
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.AssemblyInfo.cs
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.csproj.CoreCompileInputs.cache
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.dll
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\refint\Anagram.dll
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.pdb
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\Anagram.genruntimeconfig.cache
+C:\Users\Egzamin\Desktop\Anagram\Anagram\obj\Debug\net10.0\ref\Anagram.dll

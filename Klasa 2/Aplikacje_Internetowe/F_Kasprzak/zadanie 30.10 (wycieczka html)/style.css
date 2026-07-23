@@ -1,0 +1,81 @@
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin: 0;
+    background-color: white;
+}
+
+
+#nagłówek {
+    background-color: #4A90E2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+#lewy {
+    float: left;
+    width: 40%;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+
+#prawy {
+    float: right;
+    width: 40%;
+    background-color: #e9f5ff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+#joker {
+    clear: both;
+    background-color: #d1ecf1;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+
+#stopka {
+    background-color: #4A90E2;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    clear: both;
+}
+
+
+img {
+    width: 80%;
+    border: 3px solid #333;
+    border-radius: 10px;
+    margin: 10px 0;
+    transition: 0.3s;
+    height: 200px;
+}
+
+
+img:hover {
+    transform: scale(1.05);
+    border-color: #4A90E2;
+}
+
+
+button {
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #357ABD;
+}

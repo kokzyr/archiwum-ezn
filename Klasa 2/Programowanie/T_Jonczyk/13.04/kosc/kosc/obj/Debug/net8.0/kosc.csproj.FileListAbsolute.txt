@@ -1,0 +1,14 @@
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\bin\Debug\net8.0\kosc.exe
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\bin\Debug\net8.0\kosc.deps.json
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\bin\Debug\net8.0\kosc.runtimeconfig.json
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\bin\Debug\net8.0\kosc.dll
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\bin\Debug\net8.0\kosc.pdb
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.AssemblyInfoInputs.cache
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.AssemblyInfo.cs
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.csproj.CoreCompileInputs.cache
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.dll
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\refint\kosc.dll
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.pdb
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\kosc.genruntimeconfig.cache
+C:\Users\Egzamin\Desktop\13.04\kosc\kosc\obj\Debug\net8.0\ref\kosc.dll

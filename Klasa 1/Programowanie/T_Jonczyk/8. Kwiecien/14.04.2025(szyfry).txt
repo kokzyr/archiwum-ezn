@@ -1,0 +1,32 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main(){
+    string szyfrogram;
+    int klucz;
+
+    const string alfabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+    cout<<"Podaj Szyfrogram: ";
+    getline(cin,szyfrogram);
+
+    cout<< "Podaj Klucz: ";
+    cin >> klucz;
+
+    for(int i=0;i<szyfrogram.length();i++){
+        char literka = szyfrogram[i];
+        for(int j=0;j<alfabet.length();j++){
+            if(literka == alfabet[j]){
+                int nowyIndeks = (j - klucz + 26)%26;
+                szyfrogram [i] = alfabet[nowyIndeks];
+            }
+        }
+    }
+
+
+
+    cout<< "Odszyfrowany tekst: " << szyfrogram << endl;
+
+    return 0;
+}

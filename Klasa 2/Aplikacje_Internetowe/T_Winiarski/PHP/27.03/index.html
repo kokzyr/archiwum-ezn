@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Formularz</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+<div id="a">
+
+    <h2>Dane Klienta</h2>
+
+    <form action="index.php" method="post">
+
+        <div id="b">
+
+            Imię:<br>
+            <input type="text" name="imie" required><br><br>
+
+            Nazwisko:<br>
+            <input type="text" name="nazwisko" required><br><br>
+
+            Ulica:<br>
+            <input type="text" name="ulica" required><br><br>
+
+            Nr domu:<br>
+            <input type="number" name="nr" required><br><br>
+
+            Nr mieszkania:<br>
+            <input type="number" name="nrm" required><br><br>
+
+            Kod pocztowy:<br>
+            <input type="text" name="kod" placeholder="00-000" required><br><br>
+
+        </div>
+
+        <div id="c">
+
+            Miasto:<br>
+            <input type="text" name="miasto" required><br><br>
+
+            Kraj:<br>
+            <input type="text" name="kraj" required><br><br>
+
+            Telefon:<br>
+            <input type="text" name="tel"><br><br>
+
+            Fax:<br>
+            <input type="text" name="fax"><br><br>
+
+            Email:<br>
+            <input type="email" name="email" required><br><br>
+
+            WWW:<br>
+            <input type="text" name="www"><br><br>
+
+        </div>
+
+        <div id="d">
+
+            <input type="submit" value="Dodaj">
+
+            <input type="reset" value="Usuń">
+
+            <br><br>
+
+            <a href="pobierz.php">
+                <button type="button">Pobierz dane</button>
+            </a>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

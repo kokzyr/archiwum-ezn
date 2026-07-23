@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Formularz</title>
+    <link rel="stylesheet" href="css.css" type="text/css">
+</head>
+
+<body>
+
+<form action="formularz.php" method="post">
+
+    <h2>Formularz</h2>
+
+    Podaj swoje imię:
+    <input type="text" name="imie" required>
+
+    Podaj swoje nazwisko:
+    <input type="text" name="nazwisko" required>
+
+    <br>
+
+    <h3>Podaj swoją płeć:</h3>
+
+    <input type="radio" name="plec" value="kobieta" required> Kobieta
+    <input type="radio" name="plec" value="mezczyzna"> Mężczyzna
+
+    <h3>Ile masz lat?</h3>
+
+    <input type="radio" name="wiek" value="mniej_niz_15" required> mniej niż 15<br>
+    <input type="radio" name="wiek" value="15-19"> 15-19<br>
+    <input type="radio" name="wiek" value="20-29"> 20-29<br>
+    <input type="radio" name="wiek" value="30-39"> 30-39<br>
+    <input type="radio" name="wiek" value="40-60"> 40-60<br>
+    <input type="radio" name="wiek" value="wiecej_niz_60"> więcej niż 60<br>
+
+    <h3>Jaką lubisz muzykę?</h3>
+
+    <input type="radio" name="muzyka" value="rock" required> Rock<br>
+    <input type="radio" name="muzyka" value="heavy_metal"> Heavy Metal<br>
+    <input type="radio" name="muzyka" value="pop"> Pop<br>
+    <input type="radio" name="muzyka" value="techno"> Techno<br>
+    <input type="radio" name="muzyka" value="muzyka_powazna"> Muzyka poważna<br>
+
+    <input type="radio" name="muzyka" value="inna"> Inna:
+    <input type="text" name="inna_muzyka">
+
+    <h3>Jakiej przeglądarki używasz?</h3>
+
+    <select name="przegladarka[]" multiple size="3" required>
+        <option value="Chrome">Chrome</option>
+        <option value="Brave">Brave</option>
+        <option value="Safari">Safari</option>
+    </select>
+
+    <h3>Komentarz</h3>
+
+    <textarea name="komentarz" rows="5" placeholder="Wpisz komentarz..." required></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Wyślij" id="przycisk1">
+
+    <a href="odczytaj.php" class="btn">Odczytaj dane z bazy</a>
+
+</form>
+
+</body>
+</html>

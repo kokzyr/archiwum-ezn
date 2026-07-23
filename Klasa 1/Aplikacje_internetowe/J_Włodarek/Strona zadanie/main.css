@@ -1,0 +1,303 @@
+body
+{
+	margin: ;
+	background-color: ;
+	color: ;
+    font-size: ;
+}
+
+h1.logo
+{
+	font-size: ;
+	font-weight: ;
+	color: ;
+	text-align: ;
+	text-transform: ;
+	letter-spacing: ;
+	margin-top: ;
+	margin-bottom: ;
+}
+
+#topnav
+{
+	background-color: ;
+	text-align: ;
+}
+
+.menu
+{
+	list-style-type: ;
+	margin: ;
+	padding: ;
+	font-size: ;
+	min-height: ;
+	line-height: %;
+}
+
+.menu > li
+{
+	display: ;
+	padding-left: ;
+	padding-right: ;
+	border-right: ;
+}
+
+.menu > li:first-child
+{
+	border-left: ;
+}
+
+.menu a
+{
+	color: ;
+	text-decoration: ;
+}
+
+.menu a:hover
+{
+	color: ;
+}
+
+.categories
+{
+	margin-left: ;
+	margin-right: ;
+	width: ;
+	text-align: ;
+	padding: ;
+}
+
+h1
+{
+	font-size: ;
+	font-weight: ;
+	color: ;
+	margin-bottom: ;
+}
+
+.author
+{
+	display: ;
+	margin-top: ;
+}
+
+.author a
+{
+	opacity: ;
+}
+
+.author a:hover
+{
+	opacity: ;
+}
+
+figure
+{
+	margin: ;
+	padding: ;
+}
+
+figcaption
+{
+	margin-top: ;
+	padding: ;
+}
+
+.entries
+{
+	margin-left: ;
+	margin-right: ;
+	width: ;
+	text-align: ;
+	padding-top: ;
+	padding-bottom: ;
+	margin-top: ;
+}
+
+#newest
+{
+	background-color: ;
+}
+
+.entry
+{
+	background-color: ;
+	padding: ;
+	text-align: ;
+	margin-top: ;
+	border-radius: ;
+}
+
+.entryimg
+{
+	display: ;
+	margin-left: ;
+	width: ;
+}
+
+.entryimg img
+{
+	width: ;
+	height: ;
+}
+
+.entrytxt
+{
+	display: ;
+	width: ;
+	font-size: ;
+}
+
+h2
+{
+	font-size: ;
+	font-weight: ;
+	color: ;
+}
+
+.contact
+{
+	margin-left: ;
+	margin-right: ;
+	width: ;
+	text-align: ;
+	padding-bottom: ;
+	margin-bottom: ;
+}
+
+.contact p
+{
+	margin-bottom: ;
+}
+
+.bluebutton
+{
+	background-color: ;
+	padding: ;
+	color: ;
+	font-size: ;
+	text-decoration: ;
+	border-radius: ;
+	min-width: ;
+}
+
+.bluebutton:hover
+{
+	background-color: ;
+}
+
+
+.socials
+{
+	width: ;
+	text-align: ;
+	background-color: ;
+}
+
+.socialdivs
+{
+	width: ;
+	margin-left: ;
+	margin-right: ;
+}
+
+.fb
+{
+	width: ;
+	height: ;
+	float:;
+}
+
+.fb:hover
+{
+	background-color: ;
+}
+
+.yt
+{
+	width: ;
+	height: ;
+	float:;
+}
+
+.yt:hover
+{
+	background-color: ;
+}
+
+.tw
+{
+	width: ;
+	height: ;
+	float:;
+}
+
+.tw:hover
+{
+	background-color: ;
+}
+
+.gplus
+{
+	width: ;
+	height: ;
+	float:;
+}
+
+.gplus:hover
+{
+	background-color: ;
+}
+
+.info
+{
+	margin-left: ;
+	margin-right: ;
+	text-align: ;
+	padding: ;
+}
+
+.container
+{
+	margin-left: ;
+	margin-right: ;
+	width: ;
+}
+
+.west
+{
+	float: ;
+	width: ;
+	padding: ;
+	text-align: ;
+}
+
+.east
+{
+	float: ;
+	width: ;
+	padding: ;
+}
+
+.west h1
+{
+	font-size: ;
+	font-weight: ;
+	color: ;
+	margin-bottom: ;
+}
+
+.east ul
+{
+	padding-left: ;
+}
+
+.east ul > li
+{
+	margin-bottom: ;
+}
+
+.east img
+{
+	margin-top: ;
+}

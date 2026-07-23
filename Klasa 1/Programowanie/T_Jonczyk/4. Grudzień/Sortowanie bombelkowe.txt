@@ -1,0 +1,136 @@
+#include <stdio.h>
+
+
+/*
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+       BARDZO WAŻNE SORTOWANIE TZREBA SIĘ NAUCZYĆ
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Sortowanie bąbelkowe:
+-Operatory które mogą się pojawić w sortowaniu:
+    <
+    >
+    <=
+    >=
+
+1,2,3,4 - ciąg rosnący
+4,3,2,1 - ciąg nierosnący
+1,2,2,3,4 - ciąg nie rosnący
+4,3,2,2,1 - ciąg nie malejący
+
+algorytm stabilny -- nie będzie mieszał elementów które są w dobrej kolejności 
+(NIE ROBI GŁUPICH OPERACJI)
+np. 3,2,100,1
+NIE ZMAIENI 2 I 100 BO SĄ POSORTOWANE
+
+słop - ma dodatkową zmienną aby nie tsracić żadnej
+
+działanie w miejscu - sortuje tylko tą tablice nie ma dodatkowego obciążenia pamięci
+
+na czym polega metafora "bąbelkowa" -- większe bąbelki wypływają na powierzchnie szybciej
+                                       a mniejsze wolniej
+
+100,2,-10
+for(; -- bierze liczbę o jakimś indeksie i porównuje kolejne liczby w kolejnych indeksach
+    for(; -- zamienia liczby jeżeli są mniejsze
+
+1.  100,2,-10
+2.  2,100,-10
+3.  2,-10,100
+4,  -10,2,100
+KONIEC
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+TRZEBA SIĘ NAUCZYĆ (NIE MOŻNA KORZYSTAĆ Z NOTATEK NA KARTKÓWCE ZA 2 TYGODNIĘ)
+
+TABLICE MUSZĄ MÓWIĆ CO ZAWIERA TABLICA
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+*/
+
+
+int main(){
+// SORTOWANIE
+    printf("SORTOWNIE BĄBELKOWE: \n");
+    int TablicaLiczb[3] = {100,2,-10};
+    int n = sizeof(TablicaLiczb) / sizeof(TablicaLiczb)[0];
+
+    for(int i = 0; i < n; i++){
+        printf("%d ",TablicaLiczb[i]);
+    }
+
+    int i = 100;
+    for(int i = 0; i < n; i++){
+        for(int j = 0; j < n - i- 1; j++){
+        // WYJAŚNIĆ DLACZEGO "n - i - 1" TEŻ ZADZIAŁA "NIE OBOWIĄZKOWE"
+            if(TablicaLiczb[j] > TablicaLiczb[j+1]){
+                //zamaiana
+                int tmp = TablicaLiczb[j];
+                TablicaLiczb[j] = TablicaLiczb[j+1];
+                TablicaLiczb[j+1] = tmp;
+            }
+        }
+    }
+    printf("\n");
+    for(int i = 0; i < n; i++){
+        printf("%d ",TablicaLiczb[i]);
+    }
+    printf("\n");
+    printf("\n");
+
+
+//  ZAD 2.21
+    printf("DODAWANIE CO TRZECIEGO ELEMENTU: \n");
+    int tablicaSuma[11] = {1, 2, 3, 4, 5, 6, 8, 7, 8, 9, 10};
+
+    int y = sizeof(tablicaSuma)/ sizeof(tablicaSuma)[0];
+
+    for(int i = 0; i < y; i++){
+        printf("%d ", tablicaSuma[i]);
+    }
+
+    int suma = 0;
+    for(int i = 0; i < y; i++){
+        if(i % 3 == 0){
+            suma += tablicaSuma[i];
+        }
+    }
+    printf("\n");
+    printf("Suma: %d \n",suma);
+    printf("\n");
+
+//  ZAD 2.17
+    printf("WCZYTYWANA ZMIENNA OKREŚLA INDEKS W TABLICY: \n");
+    int WagaKota;
+    printf("Podaj wagę kota w kilogramach: ");
+    scanf("%d", &WagaKota);
+    int TablicaKarma[6] = {20,31,41,50,58,66};
+
+    int w = sizeof(TablicaKarma)/ sizeof(TablicaKarma)[0];
+
+    if(WagaKota <= w){
+        printf("Twój kot powinien zjeść %dg karmy", TablicaKarma[WagaKota]);
+    }   else{
+        printf("Twój kot to potwór");
+    }
+    printf("\n");
+    printf("\n");
+
+//  WYGENERUJCIE TABLICE GDZIE SĄ LICZBY OD 1 DO 100
+    printf("WPISYWANIE I WYPISYWANIE TABLICY LICZBY OD 1 DO 100 \n");
+    int Tablica100[100] = {0}; // tablice zawierają same zera
+
+    int x = sizeof(Tablica100)/ sizeof(Tablica100)[0];
+
+
+        for(int k = 0; k <= x; k++){
+            Tablica100[k] = k;
+        }
+
+        for(int q = 0; q <= x; q++){
+            if(q % 2 == 0){
+                printf("%d ",q);
+            }
+    }
+    
+    return 0;
+}

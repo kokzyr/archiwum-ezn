@@ -1,0 +1,64 @@
+/*Czcionka*/
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/*Kontener*/
+#kontener {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 1px solid #000;
+}
+
+/*Baner*/
+#baner {
+    width: 100%;
+    display: block;
+}
+
+#baner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#glowny-blok {
+    display: flex;
+}
+
+/*Lewo*/
+#lewa-kolumna {
+    width: 40%;
+    border-right: 1px solid #000;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+#lewa-kolumna h3 {
+    margin-top: 0;
+}
+
+#lewa-kolumna ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#lewa-kolumna li {
+    margin-bottom: 10px;
+}
+
+#lewa-kolumna a {
+    text-decoration: underline;
+    color: #0000EE;
+}
+
+/*Prawo*/
+#prawa-kolumna {
+    width: 60%;
+    padding: 15px;
+    box-sizing: border-box;
+}

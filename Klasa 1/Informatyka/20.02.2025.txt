@@ -1,0 +1,25 @@
+# zadanie 1 : napisz program który wypisze twoje imnie i nazwisko
+print ('Jakub Kozyra')
+
+#zadanie 2 : oblicz pole prostokąta o bokach 5 i 3
+a=5
+b=3
+print(a*b)
+
+#zadanie 3: średni artymetyczna 3 liczb podanych przez użytkownika
+x=int(input('Podaj pierwsza liczbę:'))
+y=int(input('Podaj drugą liczbę:'))
+z=int(input('Podaj trzecią liczbę:'))
+s= (x+y+z)/3
+print(s)
+
+#zadanie 4: program liczby pole kwadratu
+c=int(input('Podaj długość boku:'))
+print(c*c)
+
+#zadanie 5:obów trojkątax=int(input('Podaj pierwsza liczbę:'))
+f=int(input('Podaj długość pierwszego boku:'))
+d=int(input('Podaj długość drugiego boku:'))
+e=int(input('Podaj długość  trzeciego boku:'))
+g= (d+e+f)
+print(g)

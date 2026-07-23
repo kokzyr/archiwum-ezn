@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Hangman</title>
+	<style>
+	div{border: 5px solid blue;}
+		#lewy {height:500px; width:45%}
+		#prawyg {height:250px; width:43%}
+		#prawyd {height:250px; width:43%}
+		input{ size:60px}
+	</style>
+</head>
+<body onload = "klawiatura()">
+	<script>
+		let literki = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'];
+		function klawiatura(){
+			let pd = document.getElementById("prawyd");
+			for(let i = 0; i < literki.length; i++){
+				pd.innerHTML+=
+				"<input type = 'button' value ="+ literki[i]+
+				" onclick = 'dzialaj (literki[i])' >";
+			}
+		}
+		let halso = "ANNA";
+		
+		function haslo(){
+			let pd = document.getElementById("prawyg");
+			for(let i = 0; i < h.length; i++){
+				pd.innerHTML+=
+				"<input type = 'button' "+ 
+				" onclick = 'dzialaj (literki[i])' >";
+		}
+	</script>
+	
+	<div id="lewy"></div>
+	<div id="prawyg"></div>
+	<div id="prawyd"></div>
+</body>
+</html>

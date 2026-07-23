@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int triangle(int n){
+   if (n<=1)
+    return 1;
+    return triangle(n-1) +n;
+
+}
+
+int main(){
+    printf("%d", triangle(5));
+    
+    return 0;
+}

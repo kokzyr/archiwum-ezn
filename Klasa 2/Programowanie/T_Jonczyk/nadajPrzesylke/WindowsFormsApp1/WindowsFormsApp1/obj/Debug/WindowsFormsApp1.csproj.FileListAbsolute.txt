@@ -1,0 +1,11 @@
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\Klasa 2\Programowanie\T Jonczyk\nadajPrzesylke\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config

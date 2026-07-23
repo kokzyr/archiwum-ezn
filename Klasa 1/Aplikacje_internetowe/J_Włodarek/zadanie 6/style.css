@@ -1,0 +1,55 @@
+body
+{
+	background-color:#B1FEFA;
+	margin:0px;
+}
+
+#box
+{
+	width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+	background-color:white;
+}
+
+#title 
+{
+	background-color:#74C0C0;
+	font-size:70px;
+	text-align:center;
+	font-weight:bold;
+	text-transform:uppercase;
+	letter-spacing:10px;
+	color:#DEECEC;
+}
+
+ol
+{
+	margin-top:0px;
+	margin-left:20px;
+}
+
+ol > li 
+{
+	font-weight:bold;
+	font-size:40px;
+}
+
+ol > li > ul 
+{
+	font-weight:normal;
+	font-size:20px;
+	display:none;
+}
+
+ol > li:hover > ul 
+{
+	display:block;
+}
+
+#foto 
+{
+	font-weight:bold;
+	font-size:40px;
+	margin-left:30px;
+}

@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int wieza(int n) {
+    int poziom = 0;  
+    int dnp = 1;  
+
+    while (n >= dnp) {
+        n -= dnp;  
+        poziom++;  
+        dnp++; 
+    }
+    return poziom;
+}
+int main() {
+    int n =7;
+    printf("Wysokosc wiezy z %d domkami: %d\n", n, wieza(n));
+    return 0;
+}

@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() {
+    int x;
+
+    printf("Wprowadź wartość zmiennej x: ");
+    scanf("%d", &x);
+
+    if (x >= 0) {
+        printf("  /\\_/\\\n");
+        printf(" ( o o )\n");
+        printf("  > ^ <\n");
+    } else {
+        printf("  /\\     /\\\n");
+        printf(" {  `---'  }\n");
+        printf(" {  O   O  }\n");
+        printf(" ~~>  V  <~~\n");
+        printf("  \\  \\|/  /\n");
+        printf("   `-----'____\n");
+        printf("   /     \\    \\_\n");
+        printf("  {       }\\  )_\\_   _\n");
+        printf("  |  \\_/  |/ /  \\_\\_/ )\n");
+        printf("   \\__/  /(_/     \\__/\n");
+        printf("     (___/\n");
+    }
+
+    return 0;
+}

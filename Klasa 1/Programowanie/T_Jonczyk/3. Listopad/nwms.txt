@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int main(){
+    int liczby [5] = {2, 6, 50, 0, -32};
+    
+    int n = sizeof(liczby) / sizeof(liczby)[0];
+    int x=0;
+    
+    /*for (int i = 0; i < n; i++);{
+        printf ("Podaj %d element tablicy:", i);
+        scanf("%d",&x);
+        liczby [i] = x;
+        
+   */ }
+    
+   /* for (int i = 0; i < n; i++);
+        printf ("%d ",liczby[i]);
+
+float suma = 0 ;
+    for(int i = 0; i < n; i ++){
+        suma+=liczby[i];
+    }
+    suma/=n;
+    printf(\n"%d" , suma);
+    */
+    for(int i=0; i < n; i++){
+        if (minimum<=tablicaLiczb[i]){
+            minimum = tablicaLiczb[i];
+        }
+    }
+    printf(\n"%d" , minimum);
+}

@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+
+void wypisz(int a){
+   printf("%d", a);
+}
+int potega(int a, int n){
+
+    int tmp = 1;
+    if(n == 0){
+        return 1;
+}
+    else{
+        for(int i = 0; i < n; i++)
+            tmp = tmp * a;
+    }
+    return tmp;
+}
+int main()
+{
+   printf("%d", potega(2, 10)); //wywołanie funkcji
+    return 0;
+}

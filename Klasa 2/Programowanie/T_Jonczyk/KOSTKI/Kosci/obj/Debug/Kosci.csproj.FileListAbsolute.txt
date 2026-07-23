@@ -1,0 +1,22 @@
+C:\Users\Egzamin\Desktop\Kosci\bin\Debug\Kosci.exe.config
+C:\Users\Egzamin\Desktop\Kosci\bin\Debug\Kosci.exe
+C:\Users\Egzamin\Desktop\Kosci\bin\Debug\Kosci.pdb
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.csproj.AssemblyReference.cache
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.Form1.resources
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.Properties.Resources.resources
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.csproj.GenerateResource.cache
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.csproj.CoreCompileInputs.cache
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.exe
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.pdb
+C:\Users\Egzamin\Desktop\Kosci\obj\Debug\Kosci.exe.config
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\bin\Debug\Kosci.exe.config
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\bin\Debug\Kosci.exe
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\bin\Debug\Kosci.pdb
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.csproj.AssemblyReference.cache
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.Form1.resources
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.Properties.Resources.resources
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.csproj.GenerateResource.cache
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.csproj.CoreCompileInputs.cache
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.exe
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.pdb
+E:\Klasa 2\Programowanie\T Jonczyk\KOSTKI\Kosci\obj\Debug\Kosci.exe.config

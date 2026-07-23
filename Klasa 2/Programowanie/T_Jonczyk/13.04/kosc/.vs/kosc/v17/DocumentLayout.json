@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Egzamin\\Desktop\\13.04\\kosc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84D5221F-5E37-426D-A0B2-BF7D213E8CFF}|kosc\\kosc.csproj|c:\\users\\egzamin\\desktop\\13.04\\kosc\\kosc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D5221F-5E37-426D-A0B2-BF7D213E8CFF}|kosc\\kosc.csproj|solutionrelative:kosc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Egzamin\\Desktop\\13.04\\kosc\\kosc\\Program.cs",
+              "RelativeDocumentMoniker": "kosc\\Program.cs",
+              "ToolTip": "C:\\Users\\Egzamin\\Desktop\\13.04\\kosc\\kosc\\Program.cs",
+              "RelativeToolTip": "kosc\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:08:03.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

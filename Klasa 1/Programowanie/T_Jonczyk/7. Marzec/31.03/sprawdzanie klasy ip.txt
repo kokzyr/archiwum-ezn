@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasa IP</title>
+</head>
+<body>
+    <h1>Sprawdź klasę IP</h1>
+    <label for="ip">Wpisz swoje IP:</label>
+    <input type="text" id="ip" placeholder="np. 192.168.1.1">
+    <button onclick="sprawdzKlase()">Sprawdź klasę</button>
+    <p id="wynik"></p>
+
+    <script>
+        function sprawdzKlase() {
+            let ip = document.getElementById('ip').value.trim();
+            let wynik = document.getElementById('wynik');
+            
+            // Sprawdzamy, czy wpisany adres IP jest poprawny
+            let ipPattern = /^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/;
+            if (!ipPattern.test(ip)) {
+                wynik.textContent = 'Wpisz poprawny adres IP!';
+                return;
+            }
+
+            // Rozdzielamy adres IP na poszczególne oktety
+            let oktety = ip.split('.');
+
+            // Pierwszy oktet decyduje o klasie IP
+            let pierwszyOktet = parseInt(oktety[0]);
+
+            // Określamy klasę IP
+            let klasa = '';
+            if (pierwszyOktet >= 1 && pierwszyOktet <= 127) {
+                klasa = 'A';
+            } else if (pierwszyOktet >= 128 && pierwszyOktet <= 191) {
+                klasa = 'B';
+            } else if (pierwszyOktet >= 192 && pierwszyOktet <= 223) {
+                klasa = 'C';
+            } else if (pierwszyOktet >= 224 && pierwszyOktet <= 239) {
+                klasa = 'D';
+            } else if (pierwszyOktet >= 240 && pierwszyOktet <= 255) {
+                klasa = 'E';
+            }
+
+            // Wyświetlamy wynik
+            wynik.textContent = ` IP należy do klasy: ${klasa}`;
+        }
+    </script>
+</body>
+</html>

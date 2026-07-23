@@ -1,0 +1,51 @@
+Wiązka zadań Loty pasażerskie
+
+W plikach: loty.txt, pasazerowie.txt, bilety.txt znajdują się informacje na temat lotów, pasażerów i biletów lotniczych zakupionych przez nich w biurze podróży w drugim kwartale 2014 roku. Pierwszy wiersz każdego z plików jest wierszem nagłówko wym, a dane w wierszach rozdzielone są znakami tabulacji.
+
+W pliku loty.txt znajduje się 1027 wierszy z informacjami o lotach pasażerskich: numerem identyfikacyjnym (id_lotu), miejscem docelowym (miejsce_docelowe), datą wylotu (data) oraz godziną wylotu (godzina).
+
+Przykład
+id_lotu miejsce_docelowe data godzina
+37 Warszawa 2014-04-04 12:05
+38 Zurych 2014-04-04 13:50
+39 Londyn Stansed 2014-04-04 18:10
+Plik o nazwie pasazerowie.txt zawiera 302 wiersze z informacjami na temat pasaże-
+rów, którzy kupili bilety. Są to: identyfikator pasażera (id_pasazera), jego nazwisko (na-
+zwisko), imię (imie), ulica, przy której mieszka, wraz z numerem domu (adres), miej-
+scowość (miejscowosc) oraz telefon (tel).
+
+Przykład
+id_pasazera nazwisko imie adres miejscowosc tel
+202 Antczak Edyta Czerwcowa 40/6 Walbrzych 735223964
+203 Karpik Hanna Drewniana 8/6 Dzierzoniow 312271637
+W pliku bilety.txt znajduje się 2251 wierszy z informacjami na temat zakupionych
+przez pasażerów biletów: numerem identyfikacyjnym lotu (id_lotu) oraz identyfikatorem
+pasażera (id_pasazera).
+
+Przykład
+id_lotu id_pasazera
+142 100
+161 420
+170 161
+171 155
+
+Wykorzystując dane zawarte w tych plikach i dostępne narzędzia informatyczne, rozwiąż zadania.
+
+107.1.
+Podaj 3 miejsca docelowe, do których wyloty odbyły się w największą liczbę dni. W zestawieniu podaj miejsce docelowe oraz liczbę dni.
+107.2.
+Utwórz zestawienie, w którym podasz nazwiska i imiona pasażerów, którzy zakupili więcej
+niż 15 biletów, oraz liczbę biletów kupionych przez każdego z tych pasażerów.
+
+107.3.
+Utwórz zestawienie, w którym dla każdego numeru miesiąca z badanego okresu podasz liczbę
+biletów kupionych przez osoby z Wrocławia (Wroclaw).
+
+107.4.
+Utwórz zestawienie, w którym podasz imiona i nazwiska pasażerów, którzy kupili bilety do
+dowolnego lotniska w Londynie na samoloty, których wyloty odbyły się między 8:00 a 10:00.
+Zestawienie posortuj rosnąco według kolejności alfabetycznej nazwisk.
+
+107.5.
+Utwórz zestawienie lotów, na które nie kupiono w biurze biletów. Podaj w nim numery lotów
+i ich miejsca docelowe.

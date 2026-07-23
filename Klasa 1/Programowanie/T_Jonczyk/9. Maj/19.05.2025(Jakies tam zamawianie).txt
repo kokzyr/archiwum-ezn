@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Page Title</title>
+    <script>
+    let numer = 0;
+      function koloruj(id){
+          let x = document.getElementById(id);
+          if(parseInt(x.innerHTML)<=0)
+              x.style.backgroundColor = "red";
+			else if(parseInt(x.innerHTML)<=5 && parseInt(x.innerHTML)>=1)
+              x.style.backgroundColor = "yellow";
+           else
+            x.style.backgroundColor = "#eee";
+      }
+      
+      function aktualizuj(id){
+          let x = document.getElementById(id);
+          let y = parseInt(prompt("Podaj nową ilośc"));
+          x.innerHTML = y;
+          koloruj(id);
+      }
+      function zamow(id){
+          let x = document.getElementById(id);
+          x.innerHTML -= 1;
+          numer++;
+          let y = document.getElementById("p"+ id);
+          alert("Zamówienie nr: "+ numer + "Produkt: " + y.innerHTML);
+          koloruj(id);
+      }
+      </script>
+  </head>
+  <body onload="koloruj('p1'); koloruj('p2'); koloruj('p3'); koloruj('p4');">
+	<table border>
+        <tr>
+            <td>Produkt</td>
+            <td>Jednostka</td>
+            <td>Dostępna ilośc</td>
+            <td>Aktualizacja</td>
+            <td>Zamówienie</td>
+        </tr>
+        <tr>
+            <td id = "pp1">Skrętka U/UTP drut</td>
+            <td>Metr</td>
+            <td id = "p1">0</td>
+            <td><input type = button value = Aktualizuj onclick = 'aktualizuj("p1")'></td>
+            <td><input type = button value = Zamów onclick = 'zamow("p1")'></td>
+        </tr>
+        <tr>
+            <td id = "pp2">Skrętka U/UTP linka</td>
+            <td>Metr</td>
+            <td id = "p2">2</td>
+            <td><input type = button value = Aktualizuj onclick = 'aktualizuj("p2")'></td>
+            <td><input type = button value = Zamów onclick = 'zamow("p2")'></td>
+        </tr>
+        <tr>
+            <td id = "pp3">Wtyki 8P8C</td>
+            <td>sztuki</td>
+            <td id = "p3">10</td>
+            <td><input type = button value = Aktualizuj onclick = 'aktualizuj("p3")'></td>
+            <td><input type = button value = Zamów onclick = 'zamow("p3")'></td>
+        </tr>
+        <tr>
+            <td id = "pp4">Moduły Keystone</td>
+            <td>sztuki</td>
+            <td id = "p4">30</td>
+            <td><input type = button value = Aktualizuj onclick = 'aktualizuj("p4")'></td>
+            <td><input type = button value = Zamów onclick = 'zamow("p4")'></td>
+        </tr>
+    </table>
+  </body>
+</html>
+

@@ -1,0 +1,19 @@
+#include <iostream>
+
+int main()
+{
+    /* 1. Wypisywanie liczb 1-10 pętlą "for"
+        for(int i=1; i<11; i++){
+            printf("%d ", i);
+        }
+   */
+   
+   /*2. Suma liczb parzystych 1-20 "for"
+        int suma = 0;
+        for(int i =2; i<=20; i+=2){
+            suma+= i;
+        }
+        printf("%d", suma);
+    */
+    
+}

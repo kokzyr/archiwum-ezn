@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main()
+{
+    int wejscie[2][3] = {{1,2,8},{2, -1, 1}};
+    
+    int W = ((wejscie[0][0])*(wejscie[1][1])) - ((wejscie[1][0])*(wejscie[0][1]));
+    int Wx = ((wejscie[0][2])*(wejscie[1][1])) - ((wejscie[1][0])*(wejscie[1][2]));
+    int Wy = ((wejscie[0][0])*(wejscie[1][2])) - ((wejscie[1][0])*(wejscie[0][2]));
+    
+    int x = Wx/W;
+    int y = Wy/W;
+    
+    printf("x wynosi:%d y wynosi: %d" ,x,y);
+
+    return 0;
+}
+    

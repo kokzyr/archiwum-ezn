@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Dodaj dane</title>
+</head>
+<body>
+
+    <h2>Dodaj nowy rekord</h2>
+
+    <form action="save.php" method="POST">
+        <h3>1. Sklep</h3>
+        Podaj swoje imię: <input type="text" name="sklep_imie"><br>
+        Podaj swoje nazwisko: <input type="text" name="sklep_nazwisko"><br>
+        Produkt: <input type="text" name="sklep_produkt"><br>
+        Cena produktu: <input type="text" name="sklep_cena_produktu"><br>
+        Kod pocztowy: <input type="text" name="sklep_kod_pocztowy"><br>
+        Numer karty: <input type="text" name="sklep_numer_karty"><br>
+        Dodatkowe komentarze:<br>
+        <textarea name="sklep_dodatkowe_komentarze" placeholder="Proszę, wpisz tutaj jakiś komentarz..."></textarea><br>
+
+        <h3>2. Procesor</h3>
+        Producent: <input type="text" name="procesor_producent"><br>
+        Model: <input type="text" name="procesor_model"><br>
+        Taktowanie: <input type="text" name="procesor_taktowanie"><br>
+        Liczba rdzeni: <input type="text" name="procesor_liczba_rdzeni"><br>
+        Socket: <input type="text" name="procesor_socket"><br>
+
+        <h3>3. Karta Graficzna</h3>
+        Producent: <input type="text" name="karta_graficzna_producent"><br>
+        Model: <input type="text" name="karta_graficzna_model"><br>
+        Pamięć VRAM: <input type="text" name="karta_graficzna_pamiec_vram"><br>
+        Rodzaj pamięci: <input type="text" name="karta_graficzna_rodzaj_pamieci"><br>
+        Rekomendowana moc zasilacza: <input type="text" name="karta_graficzna_rekomendowana_moc_zasilacza"><br>
+
+        <h3>4. Zasilacz</h3>
+        Producent: <input type="text" name="zasilacz_producent"><br>
+        Model: <input type="text" name="zasilacz_model"><br>
+        Moc: <input type="text" name="zasilacz_moc"><br>
+        Certyfikat: <input type="text" name="zasilacz_certyfikat"><br>
+        Standard: <input type="text" name="zasilacz_standard"><br>
+
+        <h3>5. Obudowa</h3>
+        Producent: <input type="text" name="obudowa_producent"><br>
+        Model: <input type="text" name="obudowa_model"><br>
+        Typ obudowy: <input type="text" name="obudowa_typ_obudowy"><br>
+        Kolor: <input type="text" name="obudowa_kolor"><br>
+        Okno boczne: 
+        <input type="radio" name="obudowa_okno_boczne" value="Tak"> Tak
+        <input type="radio" name="obudowa_okno_boczne" value="Nie"> Nie<br>
+
+        <h3>6. RAM</h3>
+        Producent: <input type="text" name="ram_producent"><br>
+        Model: <input type="text" name="ram_model"><br>
+        Pojemność: <input type="text" name="ram_pojemnosc"><br>
+        Taktowanie: <input type="text" name="ram_taktowanie"><br>
+        Typ pamięci: <input type="text" name="ram_typ_pamieci"><br>
+        Opóźnienie CL: <input type="text" name="ram_opoznienie_cl"><br>
+
+        <h3>7. Dysk</h3>
+        Producent: <input type="text" name="dysk_producent"><br>
+        Model: <input type="text" name="dysk_model"><br>
+        Typ dysku: 
+        <input type="radio" name="dysk_typ_dysku" value="SSD"> SSD
+        <input type="radio" name="dysk_typ_dysku" value="HDD"> HDD<br>
+        Pojemność: <input type="text" name="dysk_pojemnosc"><br>
+        Interfejs: <input type="text" name="dysk_interfejs"><br>
+
+        <br>
+        <input type="submit" value="Zapisz dane">
+    </form>
+
+    <br>
+    <a href="get.php"><input type="button" value="Zobacz dane"></a>
+
+</body>
+</html>

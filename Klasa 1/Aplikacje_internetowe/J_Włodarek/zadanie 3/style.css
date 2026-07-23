@@ -1,0 +1,30 @@
+body
+{
+	background-color: green;
+	font-family: Verdana;
+	font-size: 25px;
+	color: black;
+}
+p
+{
+	font-weight: bold;
+	color: red;
+}
+
+a:link
+{
+	color:yellow;
+
+}
+
+a:visited
+{
+	color:pink;
+	font-size:10px;
+}
+
+a:hover
+{
+	color:orange;
+	font-size:30px;
+}

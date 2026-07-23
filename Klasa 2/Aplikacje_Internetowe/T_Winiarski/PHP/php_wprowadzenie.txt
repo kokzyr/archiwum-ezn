@@ -1,0 +1,18 @@
+PHP (ang. Hypertext Preprocesor) - wprowadzenie
+
+PHP - jezyk skryptowy dzialjacy po stronie serwera.
+    na stronie HTML mozna osadzic kod PHP, ktor zostanie 
+    wykonany ilekroc strona jest odswiezona.
+
+Test działania:
+    plik index.PHP
+
+    <?php
+        echo "TEST PHP";
+    ?>
+
+Znaczniki bloku
+    standardowy: <?php ... ?>
+    skrócony: <? ... ?>
+    ASP: <% ... %>
+    skryptowy: <script language="php"> ... </script>

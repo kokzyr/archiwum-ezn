@@ -1,0 +1,77 @@
+CREATE DATABASE teatry;
+USE teatry;
+
+CREATE TABLE IF NOT EXISTS Sztuki (
+    ID_Sztuki int PRIMARY KEY,
+    Tytul varchar(50) NOT NULL,
+    Autor varchar(50) NOT NULL,
+    Opis varchar(255) NOT NULL
+);
+
+INSERT INTO Sztuki (ID_Sztuki, Tytul, Autor, Opis)
+VALUES
+    (1, "Zemsta", "Aleksander Fredro", "dwóch typów się kłóci o mur czy coś"),
+    (2, "Balladyna", "Juliusz Słowacki", "typiara zabija siostrę potem dostaje piorunem"),
+    (3, "Pan Tadeusz", "Adam Mickiewicz", "nwmstaszek");
+
+CREATE TABLE IF NOT EXISTS Teatr (
+    ID_Teatru int PRIMARY KEY,
+    Nazwa_Teatru varchar(50) NOT NULL,
+    Miejscowosc varchar(20) NOT NULL
+);
+
+INSERT INTO Teatr (ID_Teatru, Nazwa_Teatru, Miejscowosc)
+VALUES
+    (1, "teatr 1", "Wrocław"),
+    (2, "teatr 2", "Warszawa"),
+    (3, "teatr 3", "Katowice"),
+    (4, "teatr 4", "Bydgoszcz");
+
+CREATE TABLE IF NOT EXISTS Bilety (
+    ID_Biletu int PRIMARY KEY,
+    Imie varchar(20),
+    Nazwisko varchar(20),
+    ID_Teatru int REFERENCES Teatr(ID_Teatru),
+    ID_Sztuki int REFERENCES Sztuki(ID_Sztuki),
+    Data_Sztuki date REFERENCES Teatr(Data_Sztuki)
+);
+
+INSERT INTO Bilety (ID_Biletu, Imie, Nazwisko, ID_Teatru, ID_Sztuki, Data_Sztuki)
+VALUES
+    (1, "Zbigniew", "Kucharski", 2, 2, '2026-06-07'),
+    (2, "Jan", "Kowalski", 4, 1, '2026-02-06'),
+    (3, "Tomasz", "Rudy", 3, 3, '2026-09-08'),
+    (4, "Jan", "Francuski", 2, 3, '2026-01-07'),
+    (5, "Gabe", "Newell", 1, 1, '2026-05-08');
+
+# Wyświetla ID biletu na najwcześniejszą sztukę i datę danej sztuki.
+
+SELECT ID_Biletu, Data_Sztuki
+FROM Bilety
+ORDER BY Data_Sztuki ASC
+LIMIT 1;
+
+# Wyświetla wszystkie teatry, które są we Wrocławiu.
+
+SELECT *
+FROM teatr
+WHERE Miejscowosc = "Wrocław"
+
+# Wyświetla nazwy wszystkich teatrów, na które ktoś kupił bilet.
+
+SELECT DISTINCT Nazwa_Teatru
+FROM teatr INNER JOIN Bilety
+ON teatr.ID_Teatru = Bilety.ID_Teatru;
+
+# Wyświetla nazwy sztuk, których pierwsze imiona autorów zaczynają się na A.
+
+SELECT *
+FROM Sztuki
+WHERE Sztuki.Autor LIKE 'A%';
+
+# Wyświetla opis sztuki, na którą kupiono najmniej biletów.
+
+SELECT Sztuki.Opis
+FROM Sztuki INNER JOIN Bilety
+ORDER BY COUNT(Bilety.ID_Sztuki) ASC
+LIMIT 1;

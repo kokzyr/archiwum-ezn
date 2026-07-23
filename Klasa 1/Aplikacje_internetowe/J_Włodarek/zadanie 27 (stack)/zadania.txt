@@ -1,0 +1,7 @@
+zad 1. Napisz program, który wczytuje słowo od użytkownika i wyświetla je odwrócone używając stosu. (stack<char> stos;)
+
+zad 2. Stwórz stos przy użyciu tablicy statycznej z podstawowymi operacjami push, pop, top/peek, isEmpty
+
+zad 3. Użyj stosu do sprawdzenia w c++, czy podane słowo jest palindromom (czytane tak samo od przodu i tyłu)
+
+zad 4. Napisz program sprawdzający, czy nawiasy w wyrażeniu sa prawidłowozbalansowane. Obsługuj nawiasy: (), 0, 0)

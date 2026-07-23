@@ -1,0 +1,57 @@
+<script>
+var gracz = 1;
+var plansza = [0,0,0,0,0,0,0,0,0]
+function gra(id){
+	if(gracz == 1 && plansza[id] == 0){
+		document.getElementById("d"+id).innerHTML = "O";
+        gracz = 2;
+        plansza[id] = 1;
+        }
+	else if (gracz == 2 && plansza[id] == 0){
+    	document.getElementById("d"+id).innerHTML = "X";
+		gracz = 1;
+        plansza[id] = 2;}
+        
+     if(plansza[0] == 1 && plansza[3] == 1 && plansza[6] == 1){
+        	alert ("wygrał gracz 1");
+     if (plansza[1] == 1 && plansza[4] == 1 && plansza[7] == 1)
+        	alert ("wygrał gracz 1");
+     if (plansza[0] == 1 && plansza[4] == 1 && plansza[8] == 1)
+        	alert ("wygrał gracz 1");
+        }
+}
+console.log(plansza);
+</script>
+<html>
+<head>
+	<style>
+    	#kontener{
+        border: 1px solid blue;
+        width: 156px; height: 156px;
+        }
+		#kontener > div{
+        	border: 1px solid blue;
+            width: 50px; height: 50px;
+            float: left;
+            text-align: center;
+            line-height: 50px;
+            font-size: 40px;
+            }
+    </style>
+</head>
+<body>
+<div id = "kontener">	
+	<div id = "d0" onclick='gra(0)'>0</div>
+    <div id = "d1" onclick='gra(1)'>1</div>
+    <div id = "d2" onclick='gra(2)'>2</div>
+    <div id = "d3" onclick='gra(3)'>3</div>
+    <div id = "d4" onclick='gra(4)'>4</div>
+    <div id = "d5" onclick='gra(5)'>5</div>
+    <div id = "d6" onclick='gra(6)'>6</div>
+    <div id = "d7" onclick='gra(7)'>7</div>
+    <div id = "d8" onclick='gra(8)'>8</div>
+</div>    
+</body>
+
+
+</html>

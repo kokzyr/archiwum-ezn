@@ -1,0 +1,51 @@
+*{
+	padding:10px;
+}
+
+body{
+	background-color:#efefef;
+}
+
+#cont{
+	margin-left:auto;
+	margin-right:auto;
+	margin-top:180px;
+	width:500px;
+	background-color:#ddaaaa;
+	border-radius:3%;
+	font-size:20px;
+	color:white;
+}
+
+#head{
+	font-weight:bold;
+	text-transform: uppercase;
+	text-align:center;
+	font-size:30px;
+}
+#bname{
+	font-size:13px;
+	color:red;
+	visibility: hidden;
+	
+}
+
+#bemail	{
+	font-size:13px;
+	color:red;
+	visibility: hidden;
+}
+
+#bpass{
+	font-size:13px;
+	color:red;
+	visibility: hidden;
+	
+}
+
+#bphone{
+	font-size:13px;
+	color:red;
+	visibility: hidden;
+	
+}

@@ -1,0 +1,31 @@
+<?php
+/*
+$a = 1; 
+$b = "napis";
+echo "$a.".$b;
+echo `ipconfig /all`;
+*/
+
+$x = 'A';
+$n = 10;
+
+
+
+    echo "<table border>";
+        for($i = 0; $i<$n; $i++){
+            echo"<tr>";
+            //$x = 'A';
+            //for($k = 0; $k < $i; $k++)
+                // $x++;
+                for($j = 0; $j<$n; $j++){
+                    //if($i == 0 ||$j == 0 ||$i == $n-1 ||$j == n-1 ||)
+                        //$x = 'A';
+                    if(($i %2 == 0 && $j %2 == 0)||($i %2 == 1 && $j %2 == 1))
+                        echo"<td>".$x."</td>";
+                    else
+                    echo"<td>". ' '."</td>";
+                }
+            echo"</tr>";
+        }
+    echo "</table>";
+?>

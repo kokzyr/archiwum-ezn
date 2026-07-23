@@ -1,0 +1,35 @@
+#zadanie 1 : objętość prostopadłościanu
+''' a = int (input ("Podaj pierwszy bok: "))
+b = int (input ("Podaj drugi bok: "))
+c = int (input ("Podaj trzeci bok: "))
+v=a*b*c
+print ('Objętość tego prostopadłościanu wynosi:')
+print (v)'''
+
+#zadanie 2 pole trapezu
+'''d = int (input ("Podaj pierwszy bok: "))
+e = int (input ("Podaj drugi bok: "))
+f = int (input ("Podaj wysokośc: "))
+g=((d+e)*f)/2
+print ('Pole tego trapezu wynosi:')
+print (g)'''
+
+#zadanie 3 stożek
+'''import math
+r = int (input ("Podaj r: "))
+h = int (input ("Podaj h: "))
+print((math.pi * r**2 * h)/3)'''
+
+#zadanie 3 Pb walca
+'''import math
+r = int (input ("Podaj r: "))
+h = int (input ("Podaj h: "))
+print(math.pi*r*h*2)'''
+
+#zadanie 5 pole trapezu równoramiennego
+'''d = int (input ("Podaj pierwszy bok: "))
+e = int (input ("Podaj drugi bok: "))
+f = int (input ("Podaj wysokośc: "))
+g=((d+e)*f)/2
+print ('Pole tego trapezu wynosi:')
+print (g)'''

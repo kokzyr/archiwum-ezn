@@ -1,0 +1,142 @@
+body
+{
+	background-color: #7B7A7A;
+}
+
+#container
+{
+	width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.square
+{
+	float: left;
+}
+
+.title1
+{
+	float: left;
+	background-color: #0887D5;
+	margin: 10px;
+	height:130px;
+	width:240px;
+}
+
+.title1:hover
+{
+	
+	background-color: #0776c4;
+}
+
+.title2
+{
+	float: left;
+	background-color: #2C2C2C;
+	margin: 10px;
+	height:130px;
+	width:240px;
+}
+
+.title2:hover
+{
+	
+	background-color:#1b1b1b;
+}
+
+.title3
+{
+	float: left;
+	background-color: #68F231;
+	margin: 10px;
+	height:130px;
+	width:240px;
+}
+
+.title3:hover
+{
+	
+	background-color:#57e120;
+}
+
+.title4
+{
+	background-color:#F28531;
+	margin: 10px;
+	height:130px;
+	width:500px;
+}
+
+.title4:hover
+{
+	
+	background-color:#e17420;
+}
+
+.title5
+{
+	background-color: #CBCCCC;
+	margin: 10px;
+	height:280px;
+	width:460px;
+}
+
+
+.title5:hover
+{
+	
+	background-color:#babbbb;
+}
+
+.x
+{
+	float:right;
+	background-color: #000000;
+	margin: 10px;
+	margin: 10px;
+	height:120px;
+	width:90px;
+	text-align:center;
+	padding: 5px;
+}
+
+
+.rd
+{
+	float:right;
+	background-color:#eeeeee;
+	margin: 10px;
+	height:120px;
+	width:90px;
+	text-align:center;
+	padding: 5px;
+}
+
+
+
+.fb
+{
+	float:right;
+	background-color: #4A7DFC;
+	margin: 10px;
+	height:120px;
+	width:90px;
+	text-align:center;
+	padding: 5px;
+}
+
+.yt
+{
+	float:right;
+	background-color: #FF0000;
+	margin: 10px;
+	margin: 10px;
+	height:120px;
+	width:90px;
+	text-align:center;
+	padding: 5px;
+}
+
+
+

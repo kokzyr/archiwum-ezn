@@ -1,0 +1,47 @@
+#include <iostream>
+#include <string>
+#include <unordered_map>
+
+// Funkcja do szyfrowania tekstu
+std::string szyfrujGaderpoluki(const std::string& tekst) {
+    // Mapowanie liter na podstawie klucza
+    std::unordered_map<char, char> mapaZamiany = {
+        {'G', 'A'}, {'A', 'G'},
+        {'D', 'E'}, {'E', 'D'},
+        {'R', 'Y'}, {'Y', 'R'},
+        {'P', 'O'}, {'O', 'P'},
+        {'L', 'U'}, {'U', 'L'},
+        {'K', 'I'}, {'I', 'K'}
+    };
+
+    std::string szyfrogram = "";
+
+    // Przechodzimy przez każdy znak w tekście
+    for (char znak : tekst) {
+        if (mapaZamiany.find(znak) != mapaZamiany.end()) {
+            // Jeśli znak jest w mapie, zamieniamy go
+            szyfrogram += mapaZamiany[znak];
+        } else {
+            // Jeśli znak nie jest w mapie, pozostawiamy go bez zmian
+            szyfrogram += znak;
+        }
+    }
+
+    return szyfrogram;
+}
+
+int main() {
+    std::string tekst;
+
+    // Wczytanie tekstu od użytkownika
+    std::cout << "Podaj tekst do zaszyfrowania: ";
+    std::getline(std::cin, tekst);
+
+    // Szyfrowanie tekstu
+    std::string zaszyfrowanyTekst = szyfrujGaderpoluki(tekst);
+
+    // Wyświetlanie zaszyfrowanego tekstu
+    std::cout << "Zaszyfrowany tekst: " << zaszyfrowanyTekst << std::endl;
+
+    return 0;
+}

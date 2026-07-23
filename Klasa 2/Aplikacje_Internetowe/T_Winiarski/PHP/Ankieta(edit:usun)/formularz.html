@@ -1,0 +1,39 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css.css" type="text/css">
+</head>
+<body>
+    <form action="formularz.php" method="post">
+        Podaj swoje imię: <input type="text" name="imie"/><br/>
+        Podaj swoje nazwisko: <input type="text" name="nazwisko"/><br/>
+        <br/>Podaj swoją płeć:<br/>
+        <input type="radio" name="plec" value="kobieta"/>Kobieta
+        <input type="radio" name="plec" value="mezczyzna"/>Mężczyzna<br/>
+        <br/>Ile masz lat?<br/><br/>
+        <input type="radio" name="wiek" value="mniej_niz_15"/>mniej niż 15<br/>
+        <input type="radio" name="wiek" value="15-19"/>15-19<br/>
+        <input type="radio" name="wiek" value="20-29"/>20-29<br/>
+        <input type="radio" name="wiek" value="30-39"/>30-39<br/>
+        <input type="radio" name="wiek" value="40-60"/>40-60<br/>
+        <input type="radio" name="wiek" value="wiecej_niz_60"/>wiecej niz 60<br/>
+        <br/>Jaką lubisz muzykę?<br/>
+        <br/><input type="radio" name="muzyka" value="rock"/>Rock<br/>
+        <input type="radio" name="muzyka" value="heavy_metal"/>Heavy Metal<br/>
+        <input type="radio" name="muzyka" value="pop"/>Pop<br/>
+        <input type="radio" name="muzyka" value="techno"/>Techno<br/>
+        <input type="radio" name="muzyka" value="muzyka_powazna"/>Muzyka poważna<br/>
+        <input type="radio" name="muzyka" value="inna">Inna (podaj jaką): <input type="text" name="inna_muzyka" /><br/>
+        <br/>Jakiej przeglądarki internetowej używasz?<br/>
+        <br/><select name="przegladarka" id="przegladarka" multiple size="3">
+            <option value="chrome">Chrome</option>
+            <option value="opera">Opera</option>
+            <option value="firefox">Firefox</option>
+        </select><br/>
+        <br/>Podaj swój komentarz:<br/>
+        <br/><textarea id="komentarz" name="komentarz" placeholder="Proszę, wpisz tutaj jakiś komentarz..." rows="4" cols="50"></textarea><br/>
+        <input type="submit" value="Wyślij" id="przycisk1"/>
+        <button id="przy"><a href="odczytaj.php">Odczytaj dane z bazy</a></button>
+    </form>
+</body>
+</html>

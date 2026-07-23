@@ -1,0 +1,22 @@
+#include <iostream>
+
+int main()
+{
+    int a,b,c,s;
+    
+    std::cout<<"Podaj a: ";
+    std::cin>>a;
+    std::cout<<"Podaj b: ";
+    std::cin>>b;
+    std::cout<<"Podaj c: ";
+    std::cin>>c;
+
+    s=(a+b+c)/3;
+    if (s>5)
+        std::cout<<"Średnia artymetyczna jest większa od 5 i wynosi: "<<s;
+    else if (s<5)
+        std::cout<<"Średnia artymetyczna jest mniejsza od 5 i wynosi: "<<s;
+    else if (s=5)
+        std::cout<<"Średnia artymetyczna jest równa 5";
+    return 0;
+}

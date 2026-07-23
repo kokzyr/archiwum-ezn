@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja wycieczka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <div id="nagłówek">
+        <h1>Moja wymarzona wycieczka w Karkonosze</h1>
+    </div>
+
+    
+    <div id="lewy">
+        <h2>O wycieczce</h2>
+        <p>
+            Karkonosze to jedno z najpiękniejszych pasm górskich w Polsce. 
+            Podczas mojej wymarzonej wycieczki chciałbym zdobyć Śnieżkę, 
+            zobaczyć Wodospad Kamieńczyka i odwiedzić karkonoskie schroniska. 
+            To idealne miejsce na wędrówki, kontakt z naturą i odpoczynek od codzienności.
+        </p>
+
+        <button onclick="dodajAutora()">Pokaż autora strony</button>
+        <button onclick="zmienKolor()">Zmień kolor tła</button>
+    </div>
+
+    
+    <div id="prawy">
+        <h2>Galeria zdjęć</h2>
+        <img src=sniezka.jpeg alt="Śnieżka">
+        <img src=wodospad.jpeg alt="Wodospad Kamieńczyka">
+    </div>
+
+    
+    <div id="joker">
+        <h2>Ciekawostka</h2>
+        <p>Legenda mówi, że w Karkonoszach mieszka Duch Gór – Liczyrzepa, który strzeże górskich skarbów.</p>
+    </div>
+
+    
+    <div id="stopka">
+        <p>Stronę wykonał: <span id="autor"></span></p>
+    </div>
+
+    
+    <script>
+        function dodajAutora() {
+            document.getElementById("autor").textContent = "Jakub Kozyra";
+        }
+
+        function zmienKolor() {
+            document.body.style.backgroundColor = 
+                document.body.style.backgroundColor === "lightblue" ? "white" : "lightblue";
+        }
+    </script>
+
+</body>
+</html>

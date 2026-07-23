@@ -1,0 +1,17 @@
+Uczniowie:
+	-Imie(string)
+	-Nazwisko(string)
+	-klasa(string)
+	-wiek(int)
+	-wychowawca(string)KO
+	-numer identyfikatora(int)KG
+
+Nauczyciele:
+	- klasa wychowawca(string)KG
+	- wiek(int)
+	
+Sala:
+	- klasa wychowawca(string)KO
+	- do jakiego przedmiotu(string)
+	- numer sali(int)KG
+	

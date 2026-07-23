@@ -1,0 +1,32 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main() {
+    int total_points = 1000000;  // Liczba punktów do losowania
+    int inside_circle = 0;       // Liczba punktów wewnątrz koła
+    double x, y;
+
+    // Inicjalizacja generatora liczb losowych
+    srand(time(NULL));
+
+    // Losowanie punktów
+    for (int i = 0; i < total_points; i++) {
+        // Losowanie punktów (x, y) w prostokącie o wymiarach 1x1
+        x = (double)rand() / RAND_MAX;  // Losowe x w zakresie [0, 1]
+        y = (double)rand() / RAND_MAX;  // Losowe y w zakresie [0, 1]
+
+        // Sprawdzanie, czy punkt leży w obrębie ćwiartki koła
+        if (x * x + y * y <= 1) {
+            inside_circle++;
+        }
+    }
+
+    // Obliczenie wartości pi
+    double pi_estimate = 4.0 * inside_circle / total_points;
+
+    // Wyświetlenie wyniku
+    printf("Szacowana wartość liczby pi: %f\n", pi_estimate);
+
+    return 0;
+}

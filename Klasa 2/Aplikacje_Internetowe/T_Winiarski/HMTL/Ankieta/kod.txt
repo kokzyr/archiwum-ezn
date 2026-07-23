@@ -1,0 +1,56 @@
+<!-- Środkowa część -->
+<div class="center">
+    <form>
+        <label>Imię:</label>
+        <input type="text" name="imie"><br><br>
+
+        <label>Nazwisko:</label>
+        <input type="text" name="nazwisko"><br><br>
+
+        <p>Zapytanie do pola typu "radio"</p>
+        <input type="radio" name="radio" value="opis1"> Opis1<br>
+        <input type="radio" name="radio" value="opis2"> Opis2<br><br>
+
+        <label>Wybierz kolor?</label><br>
+        <select name="kolor">
+            <option>Żółtego</option>
+            <option>Czerwonego</option>
+            <option>Niebieskiego</option>
+        </select><br><br>
+
+        <p>Zapytanie wielokrotnego wyboru:</p>
+        <input type="checkbox" name="odp1"> Odpowiedź 1<br>
+        <input type="checkbox" name="odp2"> Odpowiedź 2<br><br>
+
+        <label>Zadaj mi pytanie:</label><br>
+        <textarea name="pytanie" rows="3" cols="30"></textarea><br><br>
+
+        <label>Wybór samochodu:</label><br>
+        <select name="samochod">
+            <optgroup label="VW">
+                <option value="golf">Golf</option>
+                <option value="tiguan">Tiguan</option>
+            </optgroup>
+            <optgroup label="BMW">
+                <option value="m3">M3</option>
+                <option value="m5">M5</option>
+            </optgroup>
+        </select><br><br>
+
+        <button type="reset">Wyczyść</button>
+        <button type="submit">Wyślij ankietę</button>
+    </form>
+</div>
+
+<!-- Prawa część -->
+<div class="right">
+    <h3>menu 2</h3>
+    <table class="menu-table">
+        <tr><td colspan="2" class="box"></td></tr>
+        <tr><td class="box"></td><td class="box"></td></tr>
+        <tr><td colspan="2" class="box"></td></tr>
+    </table>
+    <br>
+    <img src="brak.jpg" alt="brak zdjęcia" width="100" height="100"><br>
+    <small>wymiary 100 x 100 px</small>
+</div>

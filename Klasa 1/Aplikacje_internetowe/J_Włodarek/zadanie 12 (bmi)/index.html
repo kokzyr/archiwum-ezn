@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<html lang="pl">
+	<head> 
+		<meta charset="utf-8">
+		<title> Bmi</title>
+		<link rel="stylesheet" href="style.css" >
+		<script type="text/javascript">              
+			function obl() {
+			 
+			 var height =document.getElementById("wzrost").value;
+			 var weight =document.getElementById("waga").value;
+			 let odp = -12;
+			 odp = weight/((height/100)*(height/100)) ;
+			 console.log(odp);
+			 document.getElementById("bmi").innerHTML="Twoje bmi to: " + odp;
+			 let napis='';
+			 if (odp<16) napis="WYGŁODZENIE!!!";
+			 else if (odp<16.9) napis="Wychudzenie";
+			 else if (odp<18.5) napis="Niedowaga";
+			 else if (odp<24.9) napis="Waga prawidłowa";
+			 else if (odp<29.9) napis="Nadwaga"
+			 else if (odp<34.9) napis="Otyłość I stopnia"
+			 else if (odp<39.9) napis="Otyłość II stopnia"
+			 else napis="Otyłość III stopnia";
+			 document.getElementById("nap").innerHTML=napis
+			 }
+
+        </script>
+
+	</head>
+
+	<body>	
+		<div id="cont">
+			Kalkulator BMI
+			</br><input type="text" id="waga" name="waga" placeholder="Waga"></br></br>
+			<input type="text" id="wzrost" name="wzrost" placeholder="Wzrost"></br></br>
+			<input type="submit" value="Oblicz BMI" onclick="obl()">
+			<div id="bmi"></div>
+			<div id="nap"></div>
+		</div>
+	</body>
+
+</html>

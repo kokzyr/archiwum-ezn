@@ -1,0 +1,90 @@
+* {
+    font-family: Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.kontener-lewy {
+    float: left;
+    width: 70%;
+}
+
+.kontener-prawy {
+    float: left;
+    width: 30%;
+}
+
+#lewy1 {
+    height: 400px;
+    width: 100%;
+    background-color: Snow;
+    text-align: center;
+}
+
+#lewy2 {
+    height: 400px;
+    width: 100%;
+    background-color: Snow;
+    font-size: 150%;
+    padding-left: 20px;
+}
+
+#prawy1 {
+    height: 150px;
+    width: 100%;
+    background-color: SteelBlue;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+
+#prawy2 {
+    height: 350px;
+    width: 100%;
+    background-color: SteelBlue;
+    color: white;
+    padding-left: 20px;
+}
+
+#prawy3 {
+    height: 300px;
+    width: 100%;
+    background-color: Snow;
+    text-align: center;
+}
+
+footer {
+    clear: both;
+    background-color: SteelBlue;
+    color: white;
+    padding: 10px;
+    padding-left: 20px;
+}
+
+h2 {
+    font-size: 250%;
+    margin: 0;
+    padding: 20px 0;
+}
+
+#lewy1 h2 a {
+    color: #4b0082;
+    text-decoration: underline;
+}
+
+#prawy2 a {
+    color: white;
+}
+
+img {
+    padding: 4px;
+}
+
+img:hover {
+    padding: 3px;
+    border: 1px solid SteelBlue;
+}

@@ -1,0 +1,14 @@
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.AssemblyInfoInputs.cache
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.AssemblyInfo.cs
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.csproj.CoreCompileInputs.cache
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\bin\Debug\net8.0\kartkowka.exe
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\bin\Debug\net8.0\kartkowka.deps.json
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\bin\Debug\net8.0\kartkowka.runtimeconfig.json
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\bin\Debug\net8.0\kartkowka.dll
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\bin\Debug\net8.0\kartkowka.pdb
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.dll
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\refint\kartkowka.dll
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.pdb
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\kartkowka.genruntimeconfig.cache
+C:\Users\Egzamin\Desktop\kartkowka\kartkowka\obj\Debug\net8.0\ref\kartkowka.dll

@@ -1,0 +1,77 @@
+body
+{
+	background-color: gray;
+}
+
+#container
+{
+	background-color; white;
+	width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#logo
+{
+	background-color: green;
+	font-size: 50px;
+	text-align: center;
+	padding: 10px;
+}
+
+#menu
+{
+	background-color: black;
+	color: white;
+	font-size: 20px;
+	text-align: center;
+	padding: 10px;
+}
+
+#sidebar
+{
+	float:left;
+	width:380px;
+	background-color: #ababab;
+	color: black;
+	font-size: 17px;
+	text-align: center;
+	padding: 10px;
+	min-height: 800px;
+	
+}
+
+#content
+{
+	float:left;
+	width:580px;
+	background-color: white;
+	color: black;
+	font-size: 15px;
+	text-align: center;
+	padding: 10px;
+	min-height: 800px;
+}
+
+#contact
+{
+	clear:both;
+	background-color: red;
+	color: black;
+	font-size: 15px;
+	text-align: center;
+	padding: 10px;
+}
+
+.option
+{
+	float:left;
+	padding: 10px;
+	border-right:2px dotted #ffffff;
+}
+
+.option:hover
+{
+	cursor:pointer;
+	background-color:#cdd1ce;
+}

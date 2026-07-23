@@ -1,0 +1,68 @@
+body{
+	background-color:black;
+}
+
+
+#container{
+	margin-left:auto;
+	margin-right:auto;
+	width:1000px;
+	background-color:#222222;
+	display:flex;
+	flex-wrap:wrap;
+	text-align:center;
+}
+
+#head{
+	background-color:red;
+	flex-basis: 100%;
+	height:50px;
+	margin:15px 
+}
+	
+	#bonam{
+		float:right;
+		margin:5px;
+	}
+
+#bp{
+	background-color:purple;
+	height:300px;
+	flex-basis:47%;
+	margin:15px;
+}
+
+	#foto{
+		margin-top:100px;
+		border: 4px solid blue ;
+	}
+
+#lewa{
+	display:flex;
+	flex-direction:collumn;
+	flex-wrap:wrap;
+	width:500px
+}
+
+	#b1{
+		background-color:yellow;
+		height:135px;
+		flex-basis:100%;
+		margin:15px;
+	}
+
+	#b2{
+		background-color:blue;
+		height:135px;
+		flex-basis:100%;
+		margin:15px;
+		margin-top:0px ;
+	}
+
+
+#ft{
+	background-color:red;
+	flex-basis: 100%;
+	height:40px;
+	margin:15px 
+}

@@ -1,0 +1,77 @@
+
+body
+{
+	background-color:#071013;
+	color:#DFE0E2;
+	maring:10px;
+}
+
+#container
+{
+	width: 900px;
+	margin-left: auto;
+	margin-right: auto;
+	background-color:#AAAAAA;
+	border-radius:50px;
+	height:auto;
+}
+
+#imp
+{
+	padding:35px;
+	text-align:center;
+	background-color:#711027;
+	height:220px;
+	border-radius:50px;	
+	font-size: 20px;
+	border: 10px solid #AAAAAA;
+}
+
+#pfp
+{
+	float:left;
+	padding:20px;
+}
+
+.zdj
+{
+	border-radius:100px;
+	border:2px solid #B7999C;
+}
+
+#om
+{
+	font-size:18px; 
+	text-align:center;
+	background-color:#cc5160;
+	padding:10px;
+	border-radius:50px;	
+	border: 10px solid #AAAAAA;
+}
+
+#om>p
+{
+	font-size:30px;
+}
+
+#kontakt
+{
+	font-size:18px; 
+	text-align:center;
+	background-color:#B7999C;
+	padding:10px;
+	border-radius:50px;	
+	border: 10px solid #AAAAAA;
+}
+
+#kontakt>p
+{
+	font-size:30px;
+}
+
+.media
+{
+	height:50px;
+	width:50px;
+}
+

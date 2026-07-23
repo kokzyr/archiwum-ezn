@@ -1,0 +1,3 @@
+- product : klasa reprezentujaca produkt (int id, string name, double price)
+- ProduceDatabase : klasa z metoda findProduceById(int id) wykorzystujaca wyszukiwanie binarne
+- Shopapp : testowa aplikacja głowna

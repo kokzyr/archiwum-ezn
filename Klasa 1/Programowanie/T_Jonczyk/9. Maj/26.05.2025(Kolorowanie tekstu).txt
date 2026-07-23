@@ -1,0 +1,20 @@
+<!DOCTYPE HTML>
+<html lang="pl">
+<head> 
+	<meta charset="utf-8">
+	<title> Kolorki </title>
+	<script>
+	function koloruj(color) {
+            document.getElementById("1").style.color = color;
+        }
+
+	</script>
+</head>
+
+<body>
+	<p id="1"> Ten tekst zmieni kolor</p>
+	<button onclick='koloruj("red")' style="background-color: red; color: white;">Czerwony</button>
+    <button onclick='koloruj("blue")' style="background-color: blue; color: white;">Niebieski</button>
+    <button onclick='koloruj("green")' style="background-color: green; color: white;">Zielony</button>
+</body> 
+</html>

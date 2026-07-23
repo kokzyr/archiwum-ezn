@@ -1,0 +1,27 @@
+<script>
+function sprawdz(){
+	const regex = /\d/
+    const regex1 = /[A-Z]/
+    let we = document.getElementById("wejscie").value;
+    let wy = document.getElementById("wyjscie");
+    
+    if(regex.test(we)){
+    	wy.style.color = "green"
+        wy.innerHTML = "zgodne"
+    }
+    else{
+    	wy.style.color = "red"
+        wy.innerHTML = "niezgodne"
+    }
+}
+</script>
+<form>
+	<input id = wejscie type = text
+    placeholder = "podaj kod pocztowy"
+    minlength = 3
+    pattern = "[a-Z0-9\._]{0,}@[a-Z0-9\._]{0,}">
+    
+    <input type = button onclick = sprawdz() value = sprawdz>
+    
+    <div id = wyjscie></div>
+</form>

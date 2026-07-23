@@ -1,0 +1,96 @@
+<!DOCTYPE HTML>
+<html lang="pl">
+	<head> 
+		<meta charset="utf-8">
+		<title> Walidacja</title>
+		<link rel="stylesheet" href="style.css" >
+		<script type="text/javascript">              
+		function checkname(){
+			const input = document.getElementById("name").value
+			console.log(input)
+			const pattern = /^[A-Z][a-z]+$/;
+			const result = pattern.test(input)
+			console.log(result);
+			
+			if (result == false){
+				document.getElementById("bname").style.visibility="visible";
+			}
+			else{
+				document.getElementById("bname").style.visibility="hidden";
+			}
+		}
+		
+		function checkphone(){
+			const input = document.getElementById("phone").value
+			console.log(input)
+			const pattern = /^[0-9]{9}$/;
+			const result = pattern.test(input)
+			console.log(result);
+			
+			if (result == false){
+				document.getElementById("bphone").style.visibility="visible";
+			}
+			else{
+				document.getElementById("bphone").style.visibility="hidden";
+			}
+		}
+			
+		function checkemail(){
+			const input = document.getElementById("email").value
+			console.log(input)
+			const pattern = /^[^\s@]+@[^\s@]+.[^\s@]+$/;
+			const result = pattern.test(input)
+			console.log(result);
+			
+			if (result == false){
+				document.getElementById("bemail").style.visibility="visible";
+			}
+			else{
+				document.getElementById("bemail").style.visibility="hidden";
+			}
+		}
+		
+		function checkpass(){
+			const input = document.getElementById("pass").value
+			console.log(input)
+			const pattern = /^[^\s]{8,}$/;
+			const result = pattern.test(input)
+			console.log(result);
+			
+			if (result == false){
+				document.getElementById("bpass").style.visibility="visible";
+			}
+			else{
+				document.getElementById("bpass").style.visibility="hidden";
+			}
+		}
+		function check_all(){
+			checkname();
+			checkphone();
+			// checkpass();
+			checkemail();
+		}
+        </script>
+
+	</head>
+
+	<body>	
+		<div id="cont">
+			<div id="head">Formularz resejtracji</div></br>
+			Imię:</br>
+			<input type="text" id="name" placeholder="Wpisz tutaj swoje imię"></br>
+			<div id="bname" >Imię powinno się zaczynać od dużej litery i mieć dwie litery</div>
+			E-mail:</br>
+			<input type="text" id="email" placeholder="Wpisz tutaj swój email"></br>
+			<div id="bemail" >Niepoprawny format email</div>
+			Hasło:</br>
+			<input type="text" id="pass" placeholder="Wpisz tutaj swoje hasło"></br>
+			<div id="bpass" >Hasło powinno zawierać co najmniej 8 znaków</div>
+			Numer telefonu:</br>
+			<input type="text" id="phone" placeholder="Wpisz tutaj swój numer telefonu"></br></br>
+			<div id="bphone" >Numer telefonu powinien mieć 9 cyfr</div>
+			<input type="submit" value="Wyślij" id="sumbit"  onclick="check_all()">
+		</div>
+	</body>
+
+</html>

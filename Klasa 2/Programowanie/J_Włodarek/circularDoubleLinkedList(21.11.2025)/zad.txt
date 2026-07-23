@@ -1,0 +1,2 @@
+Trzeba napisać linked liste (kod jest poniżej) za pomocą rekurencji bez urzycia pętli.
+Można dodatkowo zrobić rekurencyjnie jeszcze nne wersje linked listy.

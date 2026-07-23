@@ -1,0 +1,48 @@
+Python > lekgja2 > @ lekcja2.py > ..
+| import math
+2
+3 # zad 1 pole prostokata
+4 a = int(input("Podaj pierwszy bok prostokata: “))
+5 b = int(input("Podaj drugi bok prostokata: "))
+6 pole =a *b
+7 print(pole)
+3
+9 # zad 2 objetosé kuli
+
+Ty SEMA IARMARANRR AMARA ARN
+
+= int(input(“"Podaj promien kuli: "))
+
+10 r
+
+11 objetosc = (4/3) * math.pi * r**3
+
+12 print(“0ObjetosC kuli wynosi:’ a) Sbjexose),
+
+14 # zad 3 pierwiastek adr tony
+
+15 x = float(input("Podaj liczbe: "))
+
+16 pierwiastek = math.sqrt(x) be oa
+17 PETE’ 'Pierwiastek kwadratowy z 1iczby's wynosi: ", pierwiastek)
+18 |
+
+19 # zad 4 pole trojkata
+
+20 a= intj(finput "Podaj podstawe woikata: "0
+
+21 h = int(input("Podaj wysokosc trojkata: "))
+
+200 Rpole2’ = 0.5 * a * h
+
+23 J print("Pole tréjkata wynosi:", pole2)
+
+24
+
+25 it zad 5 pole koia
+
+26 r = int(input("Podaj promien kota: “))
+
+27 pole3 = math,pli * r**2
+
+28 print("Pole kola wynosi:", pole3)

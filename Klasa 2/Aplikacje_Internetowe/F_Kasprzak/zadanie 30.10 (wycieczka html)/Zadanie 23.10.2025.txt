@@ -1,0 +1,29 @@
+Zadanie: przygotować stronę na temat wycieczki, na którą WY (tak, WY) chcielibyście pojechać.
+
+Co będzie wam potrzebne:
+1. Plik HTML o nazwie "Wycieczka.html";
+2. Plik CSS o nazwie "Stylowka.css";
+3. Trochę wyobraźni i internet;
+
+Co ma być zrobione:
+Strona musi mieć minimalnie 5 bloków:
+1 blok o ID "nagłówek", który będzie nagłówkiem. w tym bloku znajduje się tytuł strony "zależnie od tematu strony, może być albo "Karkonosze", "Moja wymarzona wycieczka", czy coś takiego.
+2 blok o ID "lewy", który będzie po lewej stronie całej strony.
+3 blok o ID "prawy", to samo co wyżej tylko na prawej stronie.
+4 blok o ID "stopka", który będzie stópką strony. tutaj ma się znaleźć Napis "Stronę wykonał / wykonała:".
+5 blok jest tzw. Jokerem. możecie go postawić wszędzie, ale ma być.
+
+Wymagania co do strony:
+1. Na przeglądarce, tytuł naszej strony ma być "moja wycieczka".
+2. W którymś bloku muszą być obrazki. zakładam że minimum obrazków to 2.
+3. Najlepiej w lewym bloku żeby pojawił się tekst. Najlepiej o wycieczce. Może być to rzeczywiste miejsce, może być fikcyjne, może być z gry, filmów, książek, co wymyślicie.
+4. W którymś bloku mają być przyciski. Najlepiej 2.
+
+Wymagania co do stylu:
+1. Chciałbym aby czcionka na stronie była zmieniona. jeden styl dla całego tekstu.
+2. Chciałbym aby obrazki miały obramowanie. jakieś małe.
+3. Chciałbym, aby obrazki, po najechaniu na nie, coś się zmieniało na stronie. może to być kolor bordera, może to być...nwm, kolor tła bloku z obrazkami, może to być rozmiar obrazka. cokolwiek.
+
+Wymagania co do skryptów:
+1. W nawiązaniu do stopki: Chciałbym, aby jeden skrypt, po naciśnięciu przycisku, dodawał imię i nazwisko autora / autorki strony, w zależności kto stronę wykonał.
+2. W nawiązaniu do drugiego przycisku: Wykażcie się kreatywnością. Chce, żeby przycisk nr.2 robił...coś. Zmieniał tekst, rozwalał stronę, cokolwiek. może wstawiał nowe obrazki, może wywoływał alert na stronie.

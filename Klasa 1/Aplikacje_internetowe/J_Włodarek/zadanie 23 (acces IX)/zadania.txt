@@ -1,0 +1,34 @@
+Pracownik NFZ ma za zadanie skontrolować recepty na leki refundowane wypisane w jednej z przychodni w ciągu pierwszego kwartału 2015 roku. Ma do dyspozycji trzy pliki tekstowe: recepty.txt, leki_refundowane.txt i grupy_lekow.txt 3.
+
+Pierwszy wiersz każdego z plików jest wierszem nagłówkowym, a dane w wierszach rozdzielone są średnikami.
+
+Plik o nazwie recepty.txt zawiera informacje dotyczące wypisywanych recept; w każdym wierszu znajduje się: identyfikator recepty (ID_recepty), data wypisania recepty (Data) oraz 13-cyfrowy kod wypisanego leku    (Kod_leku). Jedna recepta może zawierać
+maksymalnie pięć leków.
+
+Przykład
+ID_recepty;Data;Kod_leku
+11/2015;2015-01-02;5909990752720
+12/2015;2015-01-02;5909990969753
+12/2015;2015-01-02;5909990967247
+
+W pliku leki_refundowane.txt zapisane są w każdym wierszu: 13-cyfrowy kod leku
+(Kod_leku), maksymalnie 90-znakowa nazwa substancji czynnej (Subst_czynna), mak-
+symalnie 160-znakowa nazwa leku, zawierająca postać i dawkę leku, (Nazwa), identyfikator
+grupy, do której dany lek należy (Id_grupy), jego cena (Cena_detaliczna) oraz cena
+refundowana (Cena_refundowana).
+
+Przykład
+Kod_leku;Subst_czynna;Nazwa;Id_grupy;Cena_detaliczna;Cena_refundowana
+4013054024331;Metforminum;Siofor 500, tabl. powl., 500 mg;15.0;12,21;3,2
+4013054024348;Metforminum;Siofor 850, tabl. powl., 850 mg;15.0;19,87;4,08
+5901720140012;Doxazosinum;Dozox, tabl., 4 mg;76.0;70,74;9,6
+
+Plik o nazwie grupy_lekow.txt zawiera identyfikator grupy (Id_grupy) oraz maksy-
+malnie 200-znakową nazwę grupy (Nazwa_grupy).
+
+Przykład
+Id_grupy;Nazwa_grupy
+1.0;Leki blokujace receptory histaminowe H2 - stosowane doustnie
+10.0;Leki przeciwbiegunkowe - loperamid
+100.1;Sulfametoksazol w polaczeniu z trimetoprymem do stosowania doustnego
+- postacie stale

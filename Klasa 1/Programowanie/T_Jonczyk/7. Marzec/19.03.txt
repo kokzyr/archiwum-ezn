@@ -1,0 +1,42 @@
+#include <stdio.h> //we/wy
+#include <stdlib.h> //zarządzanie pamięcią i obsługa błędów
+
+#define MAX_WIERSZ_DLUGOSC 255
+
+int main()
+{
+    FILE *file; //file pointer
+    char wiersz[MAX_WIERSZ_DLUGOSC]; //tablica znaków 
+    
+    file = fopen("dane.txt", "r");
+    if(file == NULL){
+        perror("Nie można otworzyć pliku");
+        return EXIT_FAILURE;
+    }
+    int linia = 1;
+    int max_licznik = 0;
+    char max_wartosc[MAX_WIERSZ_DLUGOSC];
+    while(fgets(wiersz, sizeof(wiersz),file) != NULL){
+        
+        int licznik = 0;
+        
+        int n = sizeof(wiersz)/sizeof(wiersz[0]);
+        for(int i = 0; i < n ; i++){
+            if(wiersz[i] == '1')
+               licznik++;
+        }
+        
+        printf("linia: %d, licznik jedynek: %d\n", linia, licznik);
+        if(licznik > max_licznik){
+            max_licznik = licznik;
+            for(int i = 0; i < n ; i++)
+               max_wartosc[i] = wiersz[i]; 
+        }
+        linia++;
+        
+    }
+    printf("%s", max_wartosc);
+    
+    fclose(file);
+    return 0;
+}

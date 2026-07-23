@@ -1,0 +1,55 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include <math.h>
+
+int losowanie() {
+    srand(time(NULL));
+    
+    int min = 1;
+    int max = 100;
+    int x = rand() % (max - min + 1) + min;   
+    printf("%d\n", x);
+    return x;  // Zwrócenie wylosowanej liczby
+}
+
+int main() {
+    int a;
+    printf("Podaj liczbę(0 - koniec, -1 - losuje): ");
+    scanf("%d", &a);
+    
+    if (a == 0) {
+        return 0;
+    } else if (a == -1) {
+        a = losowanie();  // Przypisanie wylosowanej liczby do a
+    }
+
+    printf("Liczba: %d jest ", a);
+    if (a % 2 == 0) {
+        printf("parzysta; \n");
+    } else {
+        printf("nieparzysta; \n");
+    }
+
+    int l = 2;  // Zaczynamy od 2, bo każda liczba jest podzielna przez 1 i siebie
+    for (int i = 2; i <= sqrt(a); i++) {  // Liczymy tylko do sqrt(a), ponieważ dzielniki większe niż sqrt(a) muszą być parą z dzielnikami mniejszymi.
+        if (a % i == 0) {
+            if (i != a / i) {  // Jeśli i jest różne od pary dzielnika (aby nie liczyć tego samego dzielnika dwukrotnie)
+                l += 2;  // Znaleziono dwa dzielniki: i i a/i
+            } else {
+                l++;  // i = a/i, więc tylko jeden dzielnik (np. dla liczby 16, dzielnikiem będzie 4 i 4)
+            }
+        }
+    }
+    printf("Liczba dzielników: %d \n", l);
+
+    int y = a;
+    int s = 0;
+    while (y > 0) {
+        s += y % 10;
+        y /= 10;
+    }
+    printf("Suma cyfr: %d", s);
+
+    return 0;
+}

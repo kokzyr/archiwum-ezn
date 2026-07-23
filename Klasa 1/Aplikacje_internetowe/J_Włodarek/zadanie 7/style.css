@@ -1,0 +1,105 @@
+body{
+	background-color:black;
+}
+
+
+#container{
+	margin-left:auto;
+	margin-right:auto;
+	width:1000px;
+	background-color:#222222;
+	display:flex;
+	flex-wrap:wrap;
+	text-align:center;
+}
+
+#head{
+	background-color:red;
+	flex-basis: 100%;
+	height:40px;
+	margin:15px 
+}
+
+#cg{
+	display:flex;
+	flex-direction:collumn;
+	flex-wrap:wrap;
+	width:300px
+}
+
+	.gren{
+		background-color:green;
+		height:80px;
+		flex-basis:100%;
+		margin:15px;
+	}
+
+#purple{
+	background-color:purple;
+	height:300px;
+	flex-basis:30%;
+	margin:15px;
+}
+
+#yb{
+	display:flex;
+	flex-direction:collumn;
+	flex-wrap:wrap;
+	width:370px
+}
+
+	#yel{
+		background-color:yellow;
+		height:135px;
+		flex-basis:100%;
+		margin:15px;
+	}
+
+	#bl{
+		background-color:blue;
+		height:135px;
+		flex-basis:100%;
+		margin:15px;
+	}
+
+#or{
+	display:flex;
+	flex-direction:collumn;
+	flex-wrap:wrap;
+	width:100%
+}
+
+	#big{
+		background-color:orange;
+		height:40px;
+		flex-basis:73%;
+		margin:15px;
+	}
+
+	#smal{
+		background-color:orange;
+		height:40px;
+		flex-basis:21%;
+		margin:15px;
+	}
+	
+#ft{
+	display:flex;
+	flex-direction:collumn;
+	flex-wrap:wrap;
+	width:100%
+}
+
+	#big1{
+		background-color:#7777ff;
+		height:40px;
+		flex-basis:63%;
+		margin:15px;
+	}
+
+	#smal1{
+		background-color:#7777ff;
+		height:40px;
+		flex-basis:31%;
+		margin:15px;
+	}

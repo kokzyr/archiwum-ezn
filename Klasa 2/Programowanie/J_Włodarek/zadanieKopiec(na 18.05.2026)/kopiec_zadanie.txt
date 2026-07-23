@@ -1,0 +1,390 @@
+#include <iostream>
+#include <vector>
+#include <stdexcept>
+#include <algorithm>
+using namespace std;
+
+// ============================================================================
+// ZADANIE: Kopiec binarny i kolejka priorytetowa
+//
+// Kopiec binarny (binary heap) to kompletne drzewo binarne spełniające własność kopca:
+//   - MAX-kopiec: każdy węzeł jest >= od swoich dzieci
+//   - MIN-kopiec: każdy węzeł jest <= od swoich dzieci
+//
+// Kopiec przechowujemy jako tablicę (indeksowanie od 0):
+//   - rodzic węzła i:        (i - 1) / 2
+//   - lewe dziecko węzła i:  2 * i + 1
+//   - prawe dziecko węzła i: 2 * i + 2
+//
+// Zadanie oceniane jest poziomami — zaimplementuj tyle poziomów, na ile
+// ocenę chcesz uzyskać. Każdy wyższy poziom zakłada poprawność poprzednich.
+// ============================================================================
+
+
+// ============================================================================
+// OCENA 2 — Podstawowe operacje kopca: sift_down i sift_up
+// ============================================================================
+//
+// TODO 1a: Zaimplementuj funkcję sift_down(heap, i, n)
+//
+// Przywraca własność MAX-kopca "w dół" od węzła i.
+// Rozmiar aktywnej części kopca to n (nie cały wektor!).
+//
+// Kroki:
+// 1. Wyznacz indeksy: left = 2*i+1, right = 2*i+2
+// 2. Znajdź największy spośród: węzła i, lewego i prawego dziecka
+//    (uwaga: dziecko istnieje tylko jeśli jego indeks < n)
+// 3. Jeśli największy to nie i — zamień heap[i] z heap[largest]
+//    i wywołaj sift_down rekurencyjnie (lub iteracyjnie) dla largest
+//
+// Złożoność: O(log n)
+//
+void sift_down(vector<int>& heap, int i, int n) {
+    // UZUPEŁNIJ KOD
+}
+
+// TODO 1b: Zaimplementuj funkcję sift_up(heap, i)
+//
+// Przywraca własność MAX-kopca "w górę" od węzła i.
+//
+// Kroki:
+// Dopóki i > 0 oraz heap[i] > heap[(i-1)/2]:
+//   - zamień heap[i] z heap[(i-1)/2]
+//   - ustaw i = (i-1)/2
+//
+// Złożoność: O(log n)
+//
+void sift_up(vector<int>& heap, int i) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 3 — Operacje kolejki priorytetowej: insert i extract_max
+// ============================================================================
+//
+// TODO 2a: Zaimplementuj funkcję insert(heap, val)
+//
+// Wstawia wartość val do MAX-kopca.
+//
+// Kroki:
+// 1. Dodaj val na koniec wektora (heap.push_back(val))
+// 2. Wywołaj sift_up dla ostatniego elementu
+//
+// Złożoność: O(log n)
+//
+void insert(vector<int>& heap, int val) {
+    // UZUPEŁNIJ KOD
+}
+
+// TODO 2b: Zaimplementuj funkcję extract_max(heap)
+//
+// Usuwa i zwraca maksymalny element z MAX-kopca.
+//
+// Kroki:
+// 1. Zapamiętaj heap[0] (maksimum)
+// 2. Przenieś ostatni element na pozycję 0: heap[0] = heap.back()
+// 3. Usuń ostatni element: heap.pop_back()
+// 4. Wywołaj sift_down(heap, 0, heap.size()) aby przywrócić własność kopca
+// 5. Zwróć zapamiętane maksimum
+//
+// Złożoność: O(log n)
+// Uwaga: zgłoś wyjątek (throw runtime_error("Kopiec jest pusty"))
+//        jeśli kopiec jest pusty
+//
+int extract_max(vector<int>& heap) {
+    // UZUPEŁNIJ KOD
+    return -1; // zastąp poprawną implementacją
+}
+
+
+// ============================================================================
+// OCENA 4 — Budowanie kopca metodą Floyda w czasie O(n)
+// ============================================================================
+//
+// TODO 3: Zaimplementuj funkcję build_heap(arr)
+//
+// Przekształca dowolny wektor w poprawny MAX-kopiec w czasie O(n)
+// (a nie O(n log n) jak przy n-krotnym wywołaniu insert).
+//
+// Klucz: liście (elementy od n/2 do n-1) są już trywialnymi kopcami.
+// Zaczynamy od ostatniego węzła wewnętrznego i idziemy w górę.
+//
+// Kroki:
+// 1. Wyznacz indeks ostatniego węzła wewnętrznego: start = n/2 - 1
+//    (gdzie n = arr.size())
+// 2. Dla i od start do 0 (włącznie), wywołaj sift_down(arr, i, n)
+//
+// Złożoność: O(n) — każdy węzeł wykonuje co najwyżej O(h) pracy,
+//            a suma wysokości wszystkich węzłów wynosi O(n)
+//
+void build_heap(vector<int>& arr) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 5 — Heapsort (sortowanie przez kopcowanie)
+// ============================================================================
+//
+// TODO 4: Zaimplementuj funkcję heapsort(arr)
+//
+// Sortuje wektor rosnąco przy użyciu kopca (in-place, O(n log n)).
+//
+// Algorytm:
+// Faza 1 — budowanie kopca:
+//   Wywołaj build_heap(arr) — teraz arr[0] to maksimum
+//
+// Faza 2 — wyciąganie maksimów:
+//   Dla i od n-1 do 1:
+//     a) Zamień arr[0] (aktualny max) z arr[i]
+//        (maksimum "ląduje" na właściwym miejscu na końcu)
+//     b) Wywołaj sift_down(arr, 0, i)
+//        (przywróć kopiec dla zmniejszonego zakresu [0, i))
+//
+// Złożoność: O(n log n) czasu, O(1) dodatkowej pamięci
+//
+void heapsort(vector<int>& arr) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 6 — k-ty największy element (selection przez kopiec)
+// ============================================================================
+//
+// TODO 5: Zaimplementuj funkcję kth_largest(arr, k)
+//
+// Zwraca k-ty największy element tablicy (k=1 to maksimum).
+// Użyj MIN-kopca rozmiaru k!!!
+//
+// Algorytm z MIN-kopcem o rozmiarze k:
+// 1. Wstaw pierwsze k elementów do min-kopca (sift_up buduje go od zera)
+//    MIN-kopiec: rodzic <= dzieci; sift_up_min i sift_down_min działają
+//    analogicznie do max-wersji, ale z odwróconymi porównaniami
+// 2. Dla każdego kolejnego elementu arr[i] (i >= k):
+//    - Jeśli arr[i] > min_heap[0] (root min-kopca):
+//      zastąp root: min_heap[0] = arr[i], wywołaj sift_down_min(min_heap, 0, k)
+// 3. Po przejściu całej tablicy: min_heap[0] to k-ty największy element
+//
+// Złożoność: O(n log k) — lepsza od O(n log n) sortowania gdy k << n
+//
+// Wskazówka: zaimplementuj pomocnicze sift_down_min i sift_up_min
+//            (identyczne jak max-wersje, ale zamieniasz > na <)
+//
+void sift_down_min(vector<int>& heap, int i, int n) {
+    // UZUPEŁNIJ KOD
+}
+
+void sift_up_min(vector<int>& heap, int i) {
+    // UZUPEŁNIJ KOD
+}
+
+int kth_largest(vector<int> arr, int k) {
+    // UZUPEŁNIJ KOD
+    return -1; // zastąp poprawną implementacją
+}
+
+
+// ============================================================================
+// Testy — NIE modyfikuj tej sekcji
+// ============================================================================
+
+void test_header(const string& title) {
+    cout << "\n=== " << title << " ===\n";
+}
+
+void print_heap(const vector<int>& h) {
+    cout << "[ ";
+    for (int x : h) cout << x << " ";
+    cout << "]\n";
+}
+
+int main() {
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 2: sift_down i sift_up
+    // ------------------------------------------------------------------------
+    test_header("OCENA 2: sift_down i sift_up");
+
+    vector<int> h1 = {1, 10, 9, 5, 6, 8};
+    // Węzeł 0 (wartość 1) narusza własność kopca — napraw go w dół
+    sift_down(h1, 0, h1.size());
+    cout << "sift_down od korzenia {1,10,9,5,6,8}: ";
+    print_heap(h1);
+    /*
+    Oczekiwany wynik:
+    [ 10 6 9 5 1 8 ] lub [ 10 5 9 1 6 8 ] (poprawna własność max-kopca)
+    */
+
+    vector<int> h2 = {10, 9, 8, 5, 6, 1, 7, 2, 3, 4};
+    // Wstawiono 7 na pozycję 6 — napraw w górę
+    sift_up(h2, 6);
+    cout << "sift_up od indeksu 6 {10,9,8,5,6,1,7,...}: ";
+    print_heap(h2);
+    /*
+    Oczekiwany wynik:
+    [ 10 9 8 5 6 1 7 2 3 4 ] (7 <= 8, brak zamiany — kopiec już poprawny)
+    */
+
+    vector<int> h3 = {10, 9, 8, 5, 6, 1, 15, 2, 3, 4};
+    sift_up(h3, 6);
+    cout << "sift_up od indeksu 6 {10,9,8,5,6,1,15,...}: ";
+    print_heap(h3);
+    /*
+    Oczekiwany wynik:
+    [ 15 9 10 5 6 1 8 2 3 4 ] (15 "wędrowało" w górę)
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 3: insert i extract_max
+    // ------------------------------------------------------------------------
+    test_header("OCENA 3: insert i extract_max");
+
+    vector<int> h4;
+    insert(h4, 5);
+    insert(h4, 3);
+    insert(h4, 8);
+    insert(h4, 1);
+    insert(h4, 12);
+    insert(h4, 7);
+    cout << "Po wstawieniu {5,3,8,1,12,7}: ";
+    print_heap(h4);
+    /*
+    Oczekiwany wynik (jedna z poprawnych reprezentacji max-kopca z root=12):
+    [ 12 8 7 1 5 3 ] lub podobna (root musi być 12)
+    */
+
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "Kopiec po extract_max: ";
+    print_heap(h4);
+    /*
+    Oczekiwany wynik:
+    extract_max: 12
+    Kopiec po extract_max: [ 8 5 7 1 3 ] lub podobna (root = 8)
+    */
+
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "extract_max: " << extract_max(h4) << "\n";
+    cout << "Kopiec po 6 extract_max (pusty): ";
+    print_heap(h4);
+    /*
+    Oczekiwany wynik:
+    extract_max: 8
+    extract_max: 7
+    extract_max: 5
+    extract_max: 3
+    extract_max: 1
+    Kopiec po 6 extract_max (pusty): [ ]
+    */
+
+    try {
+        extract_max(h4);
+        cout << "BLAD: powinien byc wyjatek!\n";
+    } catch (const runtime_error& e) {
+        cout << "Wyjątek OK: " << e.what() << "\n";
+    }
+    /*
+    Oczekiwany wynik:
+    Wyjątek OK: Kopiec jest pusty
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 4: build_heap
+    // ------------------------------------------------------------------------
+    test_header("OCENA 4: build_heap (metoda Floyda, O(n))");
+
+    vector<int> arr1 = {3, 1, 6, 5, 2, 4};
+    build_heap(arr1);
+    cout << "build_heap({3,1,6,5,2,4}): ";
+    print_heap(arr1);
+    /*
+    Oczekiwany wynik (poprawny max-kopiec, root = 6):
+    [ 6 5 4 1 2 3 ] lub inna poprawna reprezentacja z root=6
+    */
+
+    vector<int> arr2 = {9, 8, 7, 6, 5, 4, 3, 2, 1};
+    build_heap(arr2);
+    cout << "build_heap({9,...,1} — już max-kopiec): ";
+    print_heap(arr2);
+    /*
+    Oczekiwany wynik: [ 9 8 7 6 5 4 3 2 1 ] (bez zmian)
+    */
+
+    vector<int> arr3 = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+    build_heap(arr3);
+    cout << "build_heap({1,...,9} — odwrócony): ";
+    print_heap(arr3);
+    /*
+    Oczekiwany wynik (root = 9, własność max-kopca spełniona):
+    [ 9 8 7 4 5 6 3 2 1 ] lub podobna
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 5: heapsort
+    // ------------------------------------------------------------------------
+    test_header("OCENA 5: heapsort");
+
+    vector<int> s1 = {5, 3, 8, 1, 9, 2, 7, 4, 6};
+    heapsort(s1);
+    cout << "heapsort({5,3,8,1,9,2,7,4,6}): ";
+    print_heap(s1);
+    /*
+    Oczekiwany wynik:
+    [ 1 2 3 4 5 6 7 8 9 ]
+    */
+
+    vector<int> s2 = {42};
+    heapsort(s2);
+    cout << "heapsort({42}) — jeden element: ";
+    print_heap(s2);
+    /*
+    Oczekiwany wynik: [ 42 ]
+    */
+
+    vector<int> s3 = {5, 5, 5, 5, 5};
+    heapsort(s3);
+    cout << "heapsort({5,5,5,5,5}) — same równe: ";
+    print_heap(s3);
+    /*
+    Oczekiwany wynik: [ 5 5 5 5 5 ]
+    */
+
+    vector<int> s4 = {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
+    heapsort(s4);
+    cout << "heapsort({10,...,1}) — malejący: ";
+    print_heap(s4);
+    /*
+    Oczekiwany wynik: [ 1 2 3 4 5 6 7 8 9 10 ]
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 6: kth_largest
+    // ------------------------------------------------------------------------
+    test_header("OCENA 6: k-ty największy element");
+
+    vector<int> k1 = {3, 2, 1, 5, 6, 4};
+    cout << "k=2 w {3,2,1,5,6,4}: " << kth_largest(k1, 2) << "\n";
+    /*
+    Oczekiwany wynik: 5
+    */
+
+    vector<int> k2 = {3, 2, 3, 1, 2, 4, 5, 5, 6};
+    cout << "k=4 w {3,2,3,1,2,4,5,5,6}: " << kth_largest(k2, 4) << "\n";
+    /*
+    Oczekiwany wynik: 4
+    */
+
+    cout << "k=1 w {3,2,1,5,6,4}: " << kth_largest(k1, 1) << "\n";
+    cout << "k=6 w {3,2,1,5,6,4}: " << kth_largest(k1, 6) << "\n";
+    /*
+    Oczekiwany wynik:
+    k=1: 6  (największy)
+    k=6: 1  (najmniejszy)
+    */
+
+    return 0;
+}

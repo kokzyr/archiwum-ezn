@@ -1,0 +1,19 @@
+1. Ciemny tryb i wysoki kontrast – opcja przełączania motywów, personalizacja wyglądu, hybrydy jasny/ciemny.
+
+2. AI w projektowaniu – automatyczne generowanie layoutów, personalizacja treści w czasie rzeczywistym, inteligentne chatboty, dynamiczne rekomendacje.
+
+3. Mikroanimacje i interakcje – animacje przewijania, hover-efekty, subtelne przejścia, storytelling poprzez ruch.
+
+4. Elementy 3D i AR/VR – interaktywne modele, wirtualne przestrzenie, wizualizacja produktów, grywalizacja w e-commerce.
+
+5. Glassmorphism i przezroczystości – rozmyte tła, wielowarstwowe panele, połączenie z neonowymi akcentami.
+
+6. Bento-grid i niestandardowe układy – modularne kompozycje, asymetria, dynamiczne podziały ekranu, inspiracje mobile UI.
+
+7. Typografia jako główny element – ogromne fonty, customowe liternictwo, fonty zmiennoparametrowe, tekst w ruchu.
+
+8. Glow, neon i futurystyczne UI – światła LED, cyberpunkowe akcenty, efekty świetlne, gradienty z poświatą.
+
+9. Nostalgia i retro web – inspiracje latami 90. i 2000., pixel art, skeuomorfizm, animowane kursory, oldschoolowe loadingi.
+
+10. Dostępność i personalizacja UX – opcje zmiany kontrastu, rozmiaru czcionki, ograniczania ruchu, pełna zgodność z WCAG 2.2. 

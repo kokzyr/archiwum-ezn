@@ -1,0 +1,72 @@
+ZADANIA - OPERATORY BITOWE W C++
+===================================================
+
+ZADANIE 1: Sprawdzanie parzystości bitów
+---------------------------------------
+Napisz funkcję sprawdzającą czy liczba ma parzystą liczbę bitów równych 1.
+
+Przykład:
+- 5 (101 binarnie) ma 2 jedynki → PARZYSTA
+- 7 (111 binarnie) ma 3 jedynki → NIEPARZYSTA
+
+bool parzysta_liczba_bitow(unsigned int n) {
+    // Twoje rozwiązanie tutaj
+}
+
+ZADANIE 2: Rotacja bitów w lewo
+------------------------------
+Napisz funkcję obracającą bity liczby 8-bitowej w lewo o n pozycji. Tylko operatory bitowe i matematyczne!
+
+Przykład:
+- 10110000 obrócone o 2 w lewo → 11000010
+
+unsigned char rotuj_lewo(unsigned char bajt, int pozycje) {
+    // Twoje rozwiązanie tutaj
+}
+
+ZADANIE 3: Znajdowanie najdłuższej sekwencji zer
+-----------------------------------------------
+Znajdź długość najdłuższej sekwencji kolejnych zer w reprezentacji binarnej liczby.
+
+Przykład:
+- 20 (10100 binarnie) → najdłuższa sekwencja: 2 zera
+- 51 (110011 binarnie) → najdłuższa sekwencja: 2 zera
+
+int najdluzsza_sekwencja_zer(unsigned int n) {
+    // Twoje rozwiązanie tutaj
+}
+
+ZADANIE 4: Odwracanie bitów
+--------------------------
+Napisz funkcję odwracającą kolejność bitów w liczbie 8-bitowej.
+
+Przykład:
+- 11010000 → 00001011
+
+unsigned char odwroc_bity(unsigned char bajt) {
+    // Twoje rozwiązanie tutaj
+}
+
+ZADANIE 5: Sprawdzanie czy liczba jest potęgą dwójki
+--------------------------------------------------
+Sprawdź czy dana liczba jest potęgą liczby 2, nie używając pętli (wzorcowe rozwiązanie zawiera jedną linijkę i w niej jedną operację bitową)
+
+Przykład:
+- 8 (1000 binarnie) → TAK (2³)
+- 6 (110 binarnie) → NIE
+
+bool czy_potega_dwojki(unsigned int n) {
+    // Twoje rozwiązanie tutaj
+}
+
+ZADANIE 6: Liczenie bitów ustawionych na 1
+-----------------------------------------
+Policz ile bitów ma wartość 1 w reprezentacji binarnej liczby.
+
+Przykład:
+- 13 (1101 binarnie) → 3 bity
+- 7 (111 binarnie) → 3 bity
+
+int policz_jedynki(unsigned int n) {
+    // Twoje rozwiązanie tutaj
+}

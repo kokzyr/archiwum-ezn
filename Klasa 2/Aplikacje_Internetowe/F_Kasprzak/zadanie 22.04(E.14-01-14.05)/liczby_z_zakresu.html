@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Matematyka - Liczby całkowite z zakresu</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div id="kontener">
+    <a href="index.html" id="baner">
+        <img src="baner.jpeg" alt="Baner MATEMATYKA">
+    </a>
+
+    <div id="glowny-blok">
+        <div id="lewa-kolumna">
+            <h3>MENU</h3>
+            <ul>
+                <li><a href="index.html">Opis</a></li>
+                <li><a href="jaka_to_liczba.html">Jaka to liczba?</a></li>
+                <li><a href="liczby_z_zakresu.html">Liczby całkowite z zakresu</a></li>
+            </ul>
+        </div>
+
+        <div id="prawa-kolumna">
+            <h2>Zawartość podstron</h2>
+            <div id="wynik-ciagu"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    var p = prompt("Podaj liczbę początkową");
+    var k = prompt("Podaj liczbę końcową");
+    
+    var poczatek = parseInt(p);
+    var koniec = parseInt(k);
+    
+    var kontenerCiągu = document.getElementById("wynik-ciagu");
+
+    if (!isNaN(poczatek) && !isNaN(koniec)) {
+        var wynik = "Ciąg liczb: ";
+        
+        if (poczatek <= koniec) {
+            for (var i = poczatek; i <= koniec; i++) {
+                wynik += i + (i === koniec ? "" : ", ");
+            }
+        } else {
+            for (var i = poczatek; i >= koniec; i--) {
+                wynik += i + (i === koniec ? "" : ", ");
+            }
+        }
+        
+        kontenerCiągu.innerHTML = wynik;
+    } else {
+        kontenerCiągu.innerHTML = "Wprowadzono niepoprawne liczby.";
+    }
+</script>
+
+</body>
+</html>

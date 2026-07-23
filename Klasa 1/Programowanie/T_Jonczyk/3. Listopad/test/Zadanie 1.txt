@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    int u;
+    int s;
+    float x=1.5;
+    printf("Wprowadź liczbę biletów normalnych: ");
+    scanf("%d", &n);
+    printf("Wprowadź liczbę biletów ulgowych: ");
+    scanf("%d", &u);
+    
+    s= (n*3)+(u*x);
+    
+  printf("Cena za wszystie bilety wynosi:");
+    printf("%d",s);
+    return 0;
+}

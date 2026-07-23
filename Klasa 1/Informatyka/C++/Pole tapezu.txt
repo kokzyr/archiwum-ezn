@@ -1,0 +1,18 @@
+#include <iostream>
+
+int main()
+{
+    int a,b,h,p;
+    
+    std::cout<<"Podaj długość podstawy a:";
+    std::cin>>a;
+    std::cout<<"Podaj długość podstawy b:";
+    std::cin>>b;
+    std::cout<<"Podaj długość wysokości:";
+    std::cin>>h;
+
+    p=((a*b)+h)/2;
+   
+    std::cout<<"Pole tego trapezu wynosi:"<<p;
+    return 0;
+}

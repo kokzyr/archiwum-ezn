@@ -1,0 +1,91 @@
+#include <stdio.h>
+
+//3. przekazywanie tablic do funkcji
+
+void wypiszTablice(int t[], int n){
+    for(int i=0; i < n; i++){
+        printf("%d,",t[i]);
+    }
+    printf("\n");
+}
+int main()
+{
+    //7. zliczanie elementów tablicy
+    
+    int zliczanieWystąpienia(int t[], int n, int e){
+        int l = 0;
+        for(int i=0; i<n; i++){
+            if(e==t[i]){
+                l++;
+            }
+        }
+    }
+    
+   
+   // 1. inicjacja tablicy/ znacząca nazwa
+   
+   int tablicaLiczb[] = {1,2,3,4,5};
+   int tablicaLiczb1[5] = {0};
+   
+   //2. obliczanie rozmiaru tablicy
+   
+   int rozmiar = sizeof(tablicaLiczb)/sizeof(tablicaLiczb[0]);
+   
+   wypiszTablice(tablicaLiczb, n);
+   
+   //4. modyfikowanie elementów tablicy
+   
+   tablicaLiczb[1] = 100;
+   
+   for(int i = 0; i < n ; i++){
+       tablicaLiczb[1]*= 2;
+   }
+   wypiszTablice(tablicaLiczb, n);
+   
+   //5. dwuwymiar
+   
+   int tablicaDwuwymiarowaLiczbowa[2][2] = {(1,2),(2,4)};
+   
+   for(int i = 0; i < 2 ; i++){
+       for(int j = 0; j < 2 ; j++){
+           printf("%d,", tablicaDwuwymiarowaLiczbowa[i][j]);
+       }
+       printf("\n");
+   }
+   
+   //6. przechodzenie przez tablice w odwrotnej kolejnoścji
+   
+   for(int i = n-1; i >= 0; i--){
+        printf("%d,", tablicaDwuwymiarowaLiczbowa[i][j]);
+    }
+    printf("\n");
+    
+    printf("%d\n" zliczanieWystąpienia(tablicaLiczb, n, 2));
+    
+    //8. sortowamnie bąbelkowe
+    
+    for(int i = 0; i < n ; i++){
+       for(int j = 0; j < n ; j++){
+           //swap
+           if(tablicaLiczb[j]> tablicaLiczb[j+1]){
+               int tmp = tablicaLiczb[j];
+               tablicaLiczb[j] = tablicaLiczb[j + 1];
+               tablicaLiczb[j + 1]= tmp;
+           }
+       }
+    }
+    
+    wypiszTablice(tablicaLiczb, n);
+    
+    
+    //9. kopiowanie tablicy
+    
+    int kopia [6];
+    
+    for(int i = n - 1; i>=0;i--){
+        kopia[i] = wypiszTablice[i];
+    }
+    
+    
+    return 0;
+}

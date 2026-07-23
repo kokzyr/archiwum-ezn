@@ -1,0 +1,1 @@
+this overriding encapsuletion inherit/extends super overwriting hermetisetion private getter seter E=MC<sup>2</sup>

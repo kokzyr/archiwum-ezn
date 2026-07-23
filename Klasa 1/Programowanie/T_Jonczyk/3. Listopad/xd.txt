@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int szesciany(int n) {
+    int s=0;
+    for(int i=1; s<n/2; i++){
+        s= i*i*i;
+        if (s%2==1);
+          {  printf("%d ",s);}
+    }
+}
+int main(){
+    szesciany(200);
+    return 0;
+}

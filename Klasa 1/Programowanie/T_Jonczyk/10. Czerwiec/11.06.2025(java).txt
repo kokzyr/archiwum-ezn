@@ -1,0 +1,59 @@
+import java.util.Scanner;
+public class Main
+{
+	
+	public static void main(String[] args) {
+	    
+    	/*komendy
+    	    int x=100;
+    	    //short byte 
+    	    long y = 1000000000L;
+    	    float z = 3.14F;
+    	    double w = 3.14;
+    	    boolean b = true;
+    	    char a = 'z';
+    	    String napis = "To jest napis";
+    	    
+    	// wypisywanie
+    	    System.out.print("\nHello World\n");
+    	    System.out.println("Hello World");
+    	    System.out.printf("%.4f", w);
+    	    System.out.println(String.format("%.4f", w));
+    	    
+    	//wczytywanie
+    	    Scanner s1 = new Scanner(System.in);
+    	    System.out.print("podaj liczbe: ");
+    	    int l = s1.nextInt();
+    	    System.out.print(l);
+    	    
+    	    Scanner s2 = new Scanner(System.in);
+    	    System.out.print("podaj napis: ");
+    	    String n = s2.nextLine();
+    	    System.out.print(n  );
+    	    
+    	//petle
+    	    for(int i = 0; i<n.length();i++){
+    	        System.out.print(n.charAt(i) + ",");
+    	    }
+    	    
+    	    char[] tab1 = new char[10];
+    	    char tab2[] = new char[10];
+    	    char[] tab3 = {'1', 'a'};
+    	    
+    	    for(char z : tab3 ){
+    	        System.out.print(z + ",");
+    	    }
+	    int x = 1; int y 2;
+	    System.out.print(x + "" + y);
+	    String z = 3; String w = 4;
+	    System.out.print(Integer.parseInt(z) + "" + Integer.parseInt(w));*/
+	    
+	    String p = "1234";
+	    int s = 0;
+	    for(int i = 0; i<p.length();i++){
+	        //s += p.charAt(i);
+	        s += p.charAt(i) - '0';
+	    }
+	    System.out.print(s);
+	}
+}

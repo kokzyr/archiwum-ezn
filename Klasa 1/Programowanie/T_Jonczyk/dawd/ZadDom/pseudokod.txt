@@ -1,0 +1,43 @@
+#includfunkcja wczytanie()
+{
+    zadeklaruj liczba jako całkowita;
+
+    wyświetl("Podaj liczbę do rozkładu na czynniki pierwsze: ");
+    wczytaj(liczba);
+    wyświetl("Liczba początkowa: ", liczba);
+    zwróć liczba;
+}
+
+funkcja lpierwsze(liczba)
+{
+    y = 2;
+
+    dopóki (liczba != 1)
+    {
+        jeżeli (liczba % y == 0)
+        {
+            wyświetl(liczba | y);
+            liczba = liczba / y;
+            y = 2;
+        } 
+        inaczej
+        {
+            y = y + 1;
+        }
+    }
+    wyświetl("1 | ");
+}
+
+funkcja main() 
+{
+    liczba = wczytanie();
+
+    jeżeli (liczba <= 1)
+    {
+        wyświetl("Liczba musi być większa niż 1.");
+        zwróć 1;
+    }
+    
+    lpierwsze(liczba);
+    zwróć 0;
+}

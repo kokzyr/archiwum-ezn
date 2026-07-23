@@ -1,0 +1,118 @@
+body {
+  background: #111111;
+  margin:0px;
+}
+
+#content{
+	background-color:#000;
+	margin-left: auto;
+	margin-right: auto;
+	width:1000px;
+}
+
+.tata{
+	float:left;
+	height:900px;
+	width:330px;
+	background-color:#000;
+}
+
+#head{
+	font-weight:bold;
+	font-size:60px;
+	letter-spacing:9px;
+	text-transform:uppercase;
+	background-color:#1ae8d0;
+	height:80px;
+	text-align:center;
+}
+
+#kk
+{
+	background-color: black;
+	height:80px;
+	width:80px;
+	margin: auto;
+	margin-top:50px;
+	
+	animation-name: anim_1;
+	animation-duration: 1.5s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+	border: 5px solid #1ae8d0;
+}
+
+#spin
+{
+	
+	background-color: Black;
+	height:100px;
+	width:100px;
+	margin: auto;
+	margin-top:50px;
+	
+	animation-name: anim_2;
+	animation-duration: 3s;
+	animation-iteration-count: infinite;
+	animation-direction: normal;
+	border: 5px solid #1ae8d0;
+}
+
+#frame
+{
+	border: 5px solid #1ae8d0;
+	height:100px;
+	width:220px;
+	margin: auto;
+	margin-top:50px;
+}
+
+#count
+{
+	background-color: #1ae8d0;
+	height:80px;
+	width:10px;
+	margin:10px;
+	animation-name: anim_3;
+	animation-duration: 3s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+
+@keyframes anim_1{
+	0%{
+		
+	}
+	50%{
+		
+		border-radius: 25%;
+		
+	}
+	100%{
+		border-radius: 50%;
+		height:160px;
+		width:160px;
+		transform: rotatez(180deg);
+	}
+}
+
+@keyframes anim_2{
+	25%{
+		transform:rotatex(180deg);
+	}
+	50%{
+		transform: rotatey(180deg);
+	}
+	75%{
+		
+		transform: rotatez(180deg);
+	}
+}
+
+@keyframes anim_3{
+	
+	100%{
+		width: 200px;	
+	}
+}
+

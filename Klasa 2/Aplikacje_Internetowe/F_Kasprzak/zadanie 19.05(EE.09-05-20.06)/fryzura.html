@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Usługi fryzjerskie</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+<body>
+
+    <div class="kontener-lewy">
+        <div id="lewy1">
+            <h2><a href="index.html">SALON FRYZJERSKI</a></h2>
+            <img src="obraz2.jpg" alt="Czesanie">
+        </div>
+
+        <div id="lewy2">
+            <h3>Dziś promocja na strzyżenie włosów</h3>
+            <input type="radio" name="wlosy" id="krotkie" checked> Krótkie <br>
+            <input type="radio" name="wlosy" id="srednie"> Średnie <br>
+            <input type="radio" name="wlosy" id="poldlugie"> Półdługie <br>
+            <input type="radio" name="wlosy" id="dlugie"> Długie <br>
+            <button onclick="obliczCene()">Odkryj promocję</button>
+            <div id="wynik"></div>
+        </div>
+    </div>
+
+    <div class="kontener-prawy">
+        <div id="prawy1">
+            <h2>MENU</h2>
+        </div>
+
+        <div id="prawy2">
+            <ol>
+                <li><a href="fryzura.html">Strzyżenie</a>
+                    <ul>
+                        <li>krótkie</li>
+                        <li>średnie</li>
+                        <li>półdługie</li>
+                        <li>długie</li>
+                    </ul>
+                </li>
+                <li>Czesanie</li>
+                <li>Koloryzacja</li>
+            </ol>
+        </div>
+
+        <div id="prawy3">
+            <img src="obraz1.jpg" alt="Fryzjer">
+        </div>
+    </div>
+
+    <footer>
+        <p>Autor: Jakub Kozyra</p>
+    </footer>
+
+    <script>
+        function obliczCene() {
+            let cena = 0;
+            if(document.getElementById('krotkie').checked) cena = 25;
+            else if(document.getElementById('srednie').checked) cena = 30;
+            else if(document.getElementById('poldlugie').checked) cena = 40;
+            else if(document.getElementById('dlugie').checked) cena = 50;
+            
+            document.getElementById('wynik').innerHTML = "Cena strzyżenia: " + cena;
+        }
+    </script>
+</body>
+</html>

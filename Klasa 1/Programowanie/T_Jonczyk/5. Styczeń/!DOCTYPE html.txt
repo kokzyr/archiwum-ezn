@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zegar binarny</title>
+<script>
+	function zegar(){
+    	let t = document.getElementById("test");
+        let d = new Date();
+        let s = d.getSeconds();
+        let s1 = parseInt(s / 10);
+        let s2 = parseInt(s % 10);
+        let s1b = s1.toString(2);
+        let s2b = s2.toString(2);
+        
+        if (s1b.length == 1){
+        	s1b = "000" + s1b;
+        }
+        
+        if (s1b.length == 2){
+        	s1b = "00" + s1b;
+        }
+        
+        if (s1b.length == 3){
+        	s1b = "0" + s1b;
+        }
+        
+        if (s2b.length == 1){
+        	s2b = "000" + s2b;
+        }
+        
+        if (s2b.length == 2){
+        	s2b = "00" + s2b;
+        }
+        
+        if (s2b.length == 3){
+        	s2b = "0" + s2b;
+        }
+        
+        if(s1b[1] == 1){
+        	document.getElementById("s13").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s13").style.backgroundColor = "white";
+        }
+        if(s1b[2] == 1){
+        	document.getElementById("s12").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s12").style.backgroundColor = "white";
+        }
+        if(s1b[3] == 1){
+        	document.getElementById("s11").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s11").style.backgroundColor = "white";
+        }
+        if(s2b[0] == 1){
+        	document.getElementById("s24").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s24").style.backgroundColor = "white";
+        }
+        if(s2b[1] == 1){
+        	document.getElementById("s23").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s23").style.backgroundColor = "white";
+        }
+        if(s2b[2] == 1){
+        	document.getElementById("s22").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s22").style.backgroundColor = "white";
+        }
+        if(s2b[3] == 1){
+        	document.getElementById("s21").style.backgroundColor = "lightblue";
+        }
+        else {
+        	document.getElementById("s21").style.backgroundColor = "white";
+        }
+        
+        t.innerHTML = s1 + " " + s2 + " " + s1b + " " + s2b;
+    }
+</script>
+	<style>
+    	#s1 > div, #s2 > div {
+        	border: 2px solid blue;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+        }
+        #s14 {
+        	visibility: hidden;
+        }
+        #s1, #s2 {
+        	float: left;
+        }
+        
+    </style>
+</head>
+<body onload = "setInterval('zegar()', 1000)">
+
+	<div id = "sekundy">
+      <div id = "s1">
+          <div id = "s14"> s14 </div>
+          <div id = "s13"> s13 </div>
+          <div id = "s12"> s12 </div>
+          <div id = "s11"> s11 </div>
+      </div>
+
+      <div id = "s2">
+          <div id = "s24"> s24 </div>
+          <div id = "s23"> s23 </div>
+          <div id = "s22"> s22 </div>
+          <div id = "s21"> s21 </div>
+      </div>
+	</div>
+    <div id = "minuty">
+      <div id = "s1">
+          <div id = "s14"> s14 </div>
+          <div id = "s13"> s13 </div>
+          <div id = "s12"> s12 </div>
+          <div id = "s11"> s11 </div>
+      </div>
+
+      <div id = "s2">
+          <div id = "s24"> s24 </div>
+          <div id = "s23"> s23 </div>
+          <div id = "s22"> s22 </div>
+          <div id = "s21"> s21 </div>
+      </div>
+	</div>
+    <div id = "godziny">
+      <div id = "s1">
+          <div id = "s14"> s14 </div>
+          <div id = "s13"> s13 </div>
+          <div id = "s12"> s12 </div>
+          <div id = "s11"> s11 </div>
+      </div>
+
+      <div id = "s2">
+          <div id = "s24"> s24 </div>
+          <div id = "s23"> s23 </div>
+          <div id = "s22"> s22 </div>
+          <div id = "s21"> s21 </div>
+      </div>
+	</div>
+      <div id = "test"> test </div>
+
+</body>
+</html> 
