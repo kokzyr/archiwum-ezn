@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projekt własny</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="nagłówek">
+      <h1>Projekt Własny</h1>
+    </div>
+
+    <div id="content">
+      <div id="lewy">
+        <div class="leweBloczki">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin
+            finibus diam ut nibh efficitur tincidunt. Ut eget sem et ex
+            imperdiet maximus. Donec eget elit est. Nullam tempus placerat
+            convallis. Morbi nec eros sit amet urna vulputate dictum porttitor
+            in libero. Morbi blandit eget nisi ut posuere. Proin vehicula tortor
+            at elit feugiat volutpat. Aenean ut tempus augue. Fusce dictum at
+            dolor ac feugiat. Mauris erat turpis.
+          </p>
+
+          <ol>
+            <li>Tung</li>
+            <li>Tung</li>
+            <li>Sahur</li>
+          </ol>
+        </div>
+
+        <div class="leweBloczki">
+          <button onclick="pokazOdliczanie()">
+            Pokaż odliczanie do soboty
+          </button>
+
+          <button onclick="pokazZdjecie()">Pokaż zdjęcie 1</button>
+
+          <p id="odliczanie"></p>
+
+          <div id="zdjecie1"></div>
+        </div>
+      </div>
+
+      <div id="prawy">
+        <h2>Galeria zdjęć</h2>
+
+        <div class="galeria">
+          <img src="triplet.jpeg" alt="Tung Sahur" title="TUNG" />
+          <img src="triplet.jpeg" alt="Tung Sahur" title="SAHUR" />
+          <img src="triplet.jpeg" alt="Tung Sahur" title="TUNG" />
+          <img src="triplet.jpeg" alt="Tung Sahur" title="SAHUR" />
+        </div>
+      </div>
+    </div>
+
+    <div id="stopka">
+      <p>Stronę wykonał: Jakub Kozyra</p>
+    </div>
+
+    <script>
+      function pokazZdjecie() {
+        document.getElementById("zdjecie1").innerHTML =
+          '<img src="triplet.jpeg" alt="Zdjęcie 1">';
+      }
+
+      function pokazOdliczanie() {
+        const element = document.getElementById("odliczanie");
+
+        function aktualizujCzas() {
+          const teraz = new Date();
+
+          const sobota = new Date(teraz);
+
+          let dniDoSoboty = (6 - teraz.getDay() + 7) % 7;
+
+          if (dniDoSoboty === 0) {
+            dniDoSoboty = 7;
+          }
+
+          sobota.setDate(teraz.getDate() + dniDoSoboty);
+
+          sobota.setHours(0, 0, 0, 0);
+
+          const roznica = sobota - teraz;
+
+          const dni = Math.floor(roznica / (1000 * 60 * 60 * 24));
+
+          const godziny = Math.floor((roznica / (1000 * 60 * 60)) % 24);
+
+          const minuty = Math.floor((roznica / (1000 * 60)) % 60);
+
+          const sekundy = Math.floor((roznica / 1000) % 60);
+
+          element.textContent =
+            "Do soboty zostało: " +
+            dni +
+            " dni, " +
+            godziny +
+            " godz. " +
+            minuty +
+            " min. " +
+            sekundy +
+            " sek.";
+        }
+
+        aktualizujCzas();
+
+        setInterval(aktualizujCzas, 1000);
+      }
+    </script>
+  </body>
+</html>

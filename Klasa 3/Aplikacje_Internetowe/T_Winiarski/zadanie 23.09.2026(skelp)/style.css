@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+
+  font-family: Arial, sans-serif;
+
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 900px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  gap: 50px;
+
+  align-items: flex-start;
+}
+
+/* PRODUKTY */
+
+.produkty {
+  width: 500px;
+}
+
+.produkty table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid black;
+
+  padding: 12px;
+
+  text-align: left;
+}
+
+th {
+  background-color: #eeeeee;
+}
+
+.produkty th:nth-child(1) {
+  width: 55%;
+}
+
+.produkty th:nth-child(2) {
+  width: 20%;
+}
+
+.produkty th:nth-child(3) {
+  width: 25%;
+}
+
+.produkt-checkbox {
+  width: 18px;
+  height: 18px;
+
+  margin-right: 10px;
+}
+
+.ilosc {
+  width: 70px;
+
+  padding: 5px;
+
+  font-size: 16px;
+}
+
+#zamow {
+  display: block;
+
+  margin: 25px auto 0;
+
+  padding: 10px 35px;
+
+  font-size: 16px;
+
+  background-color: white;
+
+  border: 2px solid black;
+
+  cursor: pointer;
+}
+
+#zamow:hover {
+  background-color: #eeeeee;
+}
+
+/* PODSUMOWANIE */
+
+.podsumowanie {
+  width: 450px;
+
+  background-color: white;
+
+  padding: 20px;
+
+  border: 1px solid black;
+}
+
+.podsumowanie h2 {
+  margin-top: 0;
+
+  font-size: 20px;
+}
+
+.podsumowanie table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.podsumowanie th,
+.podsumowanie td {
+  border: 1px solid black;
+
+  padding: 10px;
+}
+
+.podsumowanie tfoot td {
+  font-size: 17px;
+}

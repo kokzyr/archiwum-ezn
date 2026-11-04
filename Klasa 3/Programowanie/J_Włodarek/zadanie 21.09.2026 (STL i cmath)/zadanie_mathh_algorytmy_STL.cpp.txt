@@ -1,0 +1,125 @@
+#include <iostream>
+#include <vector>
+#include <string>
+#include <cmath>
+#include <algorithm>
+#include <numeric>
+
+// ============================================================
+//  ZADANIE 1 – FUNKCJE MATEMATYCZNE (<cmath>)
+// ============================================================
+//
+//  Twoje zadanie: uzupełnij funkcję odlEuklidesowa(), która liczy
+//  odległość euklidesową między punktami (x1,y1) i (x2,y2)
+//  na dwa sposoby:
+//    a) "ręcznie"     -> std::sqrt
+//    b) za pomocą     -> std::hypot
+//  Zwróć wynik metody (b) - hypot jest dokładniejszy numerycznie.
+
+double odlEuklidesowa(double x1, double y1, double x2, double y2) {
+    // UZUPEŁNIJ KOD TUTAJ
+}
+
+//  Uzupełnij funkcję zaokraglaniaDemo(), która dla podanej liczby x
+//  wypisuje na ekran w jednej linii (dokładnie w tej kolejności,
+//  oddzielone spacją): ceil(x), floor(x), round(x)
+//  Przykład dla x = 4.5:  5 4 5
+void zaokraglaniaDemo(double x) {
+    // UZUPEŁNIJ KOD TUTAJ
+}
+
+// ============================================================
+//  ZADANIE 2 – SORTOWANIE I WYSZUKIWANIE BINARNE (std::sort, std::binary_search)
+// ============================================================
+//
+//  std::sort(begin, end)                    -> sortuje zakres, O(n log n)
+//  std::binary_search(begin, end, wartosc)   -> szuka w SORTOWANYM zakresie, O(log n)
+//
+//  Uwaga: binary_search DZIAŁA TYLKO na już posortowanych danych!
+//
+//  Twoje zadanie: uzupełnij funkcję sortujIWyszukaj(), która:
+//    - sortuje wektor 'dane'
+//    - zwraca true, jeśli 'szukana' wartość występuje w wektorze
+
+bool sortujIWyszukaj(std::vector<int>& dane, int szukana) {
+    // UZUPEŁNIJ KOD TUTAJ
+}
+
+// ============================================================
+//  ZADANIE 3 – STATYSTYKI OCEN (accumulate, min_element, max_element, count_if)
+// ============================================================
+//
+//  Uzupełnij funkcję statystykiOcen(), która dla wektora ocen wypełnia
+//  argumenty przekazane przez referencję:
+//    suma       -> suma wszystkich ocen (accumulate)
+//    najnizsza  -> najniższa ocena (*min_element(...))
+//    najwyzsza  -> najwyższa ocena (*max_element(...))
+//    liczbaCelujacych -> liczba ocen równych 6 (count_if z lambdą)
+
+void statystykiOcen(const std::vector<int>& oceny,
+                     int& suma, int& najnizsza, int& najwyzsza,
+                     int& liczbaCelujacych) {
+    // UZUPEŁNIJ KOD TUTAJ
+}
+
+// ============================================================
+//  ZADANIE 4 – TRANSFORMACJA I PREDYKATY (transform, all_of, any_of)
+// ============================================================
+//
+//  Uzupełnij funkcję przeliczNaProcentyIOcen(), która:
+//    a) tworzy nowy wektor 'procenty' tej samej długości co 'punkty',
+//       gdzie procenty[i] = round((punkty[i] / maxPunktow) * 100.0)
+//       (użyj std::transform z lambdą korzystającą z maxPunktow)
+//    b) zwraca true, jeśli WSZYSCY uczniowie mają >= 50 procent (all_of)
+
+bool przeliczNaProcentyIOcen(const std::vector<double>& punkty,
+                              double maxPunktow,
+                              std::vector<double>& procenty) {
+    procenty.resize(punkty.size());
+
+    // UZUPEŁNIJ KOD TUTAJ
+}
+
+// ============================================================
+//  MAIN – testy
+// ============================================================
+int main() {
+    // ── Zadanie 1: Funkcje matematyczne ─────────────────────
+    std::cout << "=== ZADANIE 1: Funkcje matematyczne (cmath) ===\n";
+    double d = odlEuklidesowa(0, 0, 3, 4);
+    std::cout << "Odleglosc (0,0)-(3,4) = " << d << "  (oczek. 5)\n";
+
+    std::cout << "Zaokraglenia dla 4.5 (ceil floor round): ";
+    zaokraglaniaDemo(4.5);
+    std::cout << "Oczekiwane: 5 4 5 (lub 4 w round, sprawdz zasady bankera)\n\n";
+
+    // ── Zadanie 2: Sortowanie i wyszukiwanie binarne ────────
+    std::cout << "=== ZADANIE 2: sort + binary_search ===\n";
+    std::vector<int> dane = {15, 3, 9, 42, 7, 23, 1, 8};
+    bool znaleziono = sortujIWyszukaj(dane, 23);
+    std::cout << "Dane po sortowaniu: ";
+    for (int x : dane) std::cout << x << " ";
+    std::cout << "\nCzy 23 jest w zbiorze? " << (znaleziono ? "TAK" : "NIE") << "  (oczek. TAK)\n\n";
+
+    // ── Zadanie 3: Statystyki ocen ───────────────────────────
+    std::cout << "=== ZADANIE 3: Statystyki ocen ===\n";
+    std::vector<int> oceny = {4, 6, 3, 5, 6, 2, 6, 4};
+    int suma, najnizsza, najwyzsza, celujace;
+    statystykiOcen(oceny, suma, najnizsza, najwyzsza, celujace);
+    std::cout << "Suma: " << suma << " (oczek. 36)\n";
+    std::cout << "Najnizsza: " << najnizsza << " (oczek. 2)\n";
+    std::cout << "Najwyzsza: " << najwyzsza << " (oczek. 6)\n";
+    std::cout << "Liczba celujacych (6): " << celujace << " (oczek. 3)\n\n";
+
+    // ── Zadanie 4: Transformacja i predykaty ─────────────────
+    std::cout << "=== ZADANIE 4: transform + all_of ===\n";
+    std::vector<double> punkty = {45, 38, 30, 50, 42};
+    std::vector<double> procenty;
+    bool wszyscyZdali = przeliczNaProcentyIOcen(punkty, 50.0, procenty);
+    std::cout << "Procenty: ";
+    for (double p : procenty) std::cout << p << " ";
+    std::cout << "\nOczekiwane: 90 76 60 100 84\n";
+    std::cout << "Czy wszyscy >= 50%? " << (wszyscyZdali ? "TAK" : "NIE") << "  (oczek. NIE)\n\n";
+
+    return 0;
+}

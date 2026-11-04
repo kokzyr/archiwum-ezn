@@ -1,0 +1,462 @@
+#include <iostream>
+#include <vector>
+#include <string>
+#include <stdexcept>
+using namespace std;
+
+// ============================================================================
+// ZADANIE: Quick Sort i Merge Sort
+//
+// Quick Sort — algorytm "dziel i zwyciężaj":
+//   1. Wybierz element pivot (np. ostatni element)
+//   2. Podziel tablicę na dwie części:
+//      - lewa:  elementy <= pivot
+//      - prawa: elementy >  pivot
+//   3. Rekurencyjnie posortuj obie części
+//
+// Merge Sort — algorytm "dziel i zwyciężaj":
+//   1. Podziel tablicę na dwie równe połowy
+//   2. Rekurencyjnie posortuj obie połowy
+//   3. Scal (merge) dwie posortowane połowy w jedną posortowaną tablicę
+//
+// Zadanie oceniane jest poziomami — zaimplementuj tyle poziomów, na ile
+// ocenę chcesz uzyskać. Każdy wyższy poziom zakłada poprawność poprzednich.
+// ============================================================================
+
+
+// ============================================================================
+// OCENA 2 — Podstawowy Quick Sort (pivot = ostatni element)
+// ============================================================================
+//
+// TODO 1: Zaimplementuj funkcję partition(arr, low, high)
+//
+// Wyznacza właściwą pozycję pivota (arr[high]) w tablicy
+// i przestawia mniejsze elementy na lewo, większe na prawo.
+//
+// Kroki:
+// 1. pivot = arr[high]
+// 2. i = low - 1  (indeks mniejszego elementu)
+// 3. Dla j od low do high-1:
+//    - Jeśli arr[j] <= pivot:
+//        i++, zamień arr[i] z arr[j]
+// 4. Zamień arr[i+1] z arr[high]  (umieść pivot na właściwym miejscu)
+// 5. Zwróć i+1  (indeks pivota)
+//
+// Złożoność: O(n)
+//
+int partition(vector<int>& arr, int low, int high)
+{
+    // UZUPEŁNIJ KOD
+    return -1; // zastąp poprawną implementacją
+}
+
+// TODO 2: Zaimplementuj funkcję quickSort(arr, low, high)
+//
+// Rekurencyjnie sortuje podtablicę arr[low..high].
+//
+// Kroki:
+// 1. Przypadek bazowy: jeśli low >= high, zakończ (podtablica ma 0 lub 1 element)
+// 2. Wywołaj partition(arr, low, high) → dostaniesz indeks pivota pi
+// 3. Rekurencyjnie posortuj lewą część:  quickSort(arr, low, pi-1)
+// 4. Rekurencyjnie posortuj prawą część: quickSort(arr, pi+1, high)
+//
+// Złożoność: O(n log n) średnio, O(n^2) pesymistycznie
+//
+void quickSort(vector<int>& arr, int low, int high) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 3 — Podstawowy Merge Sort
+// ============================================================================
+//
+// TODO 3: Zaimplementuj funkcję merge(arr, left, mid, right)
+//
+// Scala dwie posortowane połowy: arr[left..mid] i arr[mid+1..right]
+// w jedną posortowaną podtablicę arr[left..right].
+//
+// Kroki:
+// 1. Wyznacz rozmiary: n1 = mid-left+1, n2 = right-mid
+// 2. Utwórz tymczasowe tablice L[n1] i R[n2]
+// 3. Skopiuj dane: L[i] = arr[left+i], R[j] = arr[mid+1+j]
+// 4. Scal L i R z powrotem do arr[left..right]:
+//    - Porównuj L[i] z R[j], wstawiaj mniejszy do arr[k]
+// 5. Skopiuj pozostałe elementy z L (jeśli zostały)
+// 6. Skopiuj pozostałe elementy z R (jeśli zostały)
+//
+// Złożoność: O(n) czasu, O(n) dodatkowej pamięci
+//
+void merge(vector<int>& arr, int left, int mid, int right)
+{
+    // UZUPEŁNIJ KOD
+}
+
+// TODO 4: Zaimplementuj funkcję mergeSort(arr, left, right)
+//
+// Rekurencyjnie sortuje podtablicę arr[left..right].
+//
+// Kroki:
+// 1. Przypadek bazowy: jeśli left >= right, zakończ
+// 2. Oblicz środek: mid = left + (right - left) / 2
+//    (taka postać zapobiega przepełnieniu dla dużych indeksów)
+// 3. Rekurencyjnie posortuj lewą połowę:  mergeSort(arr, left, mid)
+// 4. Rekurencyjnie posortuj prawą połowę: mergeSort(arr, mid+1, right)
+// 5. Scal obie połowy: merge(arr, left, mid, right)
+//
+// Złożoność: O(n log n) zawsze (najgorszy = średni = najlepszy przypadek)
+//
+void mergeSort(vector<int>& arr, int left, int right) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 4 — Quick Sort z losowym pivotem (ochrona przed przypadkiem O(n²))
+// ============================================================================
+//
+// TODO 5: Zaimplementuj funkcję partitionRandom(arr, low, high)
+//
+// Identyczna jak partition, ale przed podziałem losuje pivot spośród
+// elementów arr[low..high] i zamienia go z arr[high].
+//
+// Kroki:
+// 1. Wylosuj indeks: randIdx = low + rand() % (high - low + 1)
+// 2. Zamień arr[randIdx] z arr[high]  (pivot na końcu)
+// 3. Wykonaj standardową procedurę partition (schemat Lomuto)
+//    i zwróć indeks pivota
+//
+// Dlaczego to pomaga?
+// Dla posortowanej lub prawie posortowanej tablicy zwykły Quick Sort
+// (pivot = ostatni) degeneruje do O(n²). Losowy pivot sprawia, że
+// oczekiwana złożoność to O(n log n) niezależnie od danych wejściowych.
+//
+int partitionRandom(vector<int>& arr, int low, int high) {
+    // UZUPEŁNIJ KOD
+    return -1; // zastąp poprawną implementacją
+}
+
+void quickSortRandom(vector<int>& arr, int low, int high) {
+    // UZUPEŁNIJ KOD
+}
+
+
+// ============================================================================
+// OCENA 5 — Merge Sort z optymalizacją pamięci (bufor pomocniczy)
+// ============================================================================
+//
+// TODO 6: Zaimplementuj funkcję mergeSortOptimized(arr, buf, left, right)
+//
+// Standardowy Merge Sort przy każdym wywołaniu merge() alokuje nową pamięć
+// tymczasową. W wersji zoptymalizowanej tworzymy bufor buf tylko RAZ
+// (o rozmiarze arr.size()) i wielokrotnie go używamy.
+//
+// Kroki dla merge z buforem:
+// 1. Skopiuj arr[left..right] do buf[left..right]
+// 2. Scal buf[left..mid] i buf[mid+1..right] z powrotem do arr[left..right]
+//    (porównujesz elementy bufora, zapisujesz wynik do oryginalnej tablicy)
+//
+// Kroki dla mergeSortOptimized:
+// 1. Przypadek bazowy: left >= right → zakończ
+// 2. Oblicz mid = left + (right - left) / 2
+// 3. Rekurencja: mergeSortOptimized(arr, buf, left, mid)
+// 4. Rekurencja: mergeSortOptimized(arr, buf, mid+1, right)
+// 5. Wywołaj merge z buforem
+//
+// Zaleta: zamiast O(n log n) alokacji mamy tylko jedną alokację O(n)
+//
+void mergeWithBuffer(vector<int>& arr, vector<int>& buf, int left, int mid, int right) {
+    // UZUPEŁNIJ KOD
+}
+
+void mergeSortOptimized(vector<int>& arr, vector<int>& buf, int left, int right) {
+    // UZUPEŁNIJ KOD
+}
+
+// Funkcja opakowująca (wrapper) — tworzy bufor i wywołuje rekurencję
+void mergeSortOpt(vector<int>& arr) {
+    vector<int> buf(arr.size());
+    mergeSortOptimized(arr, buf, 0, (int)arr.size() - 1);
+}
+
+
+// ============================================================================
+// OCENA 6 — Wyszukiwanie k-tego najmniejszego elementu algorytmem QuickSelect
+// ============================================================================
+//
+// TODO 7: Zaimplementuj funkcję quickSelect(arr, low, high, k)
+//
+// Zwraca k-ty najmniejszy element (k=1 to minimum) w podtablicy arr[low..high].
+// Działa jak Quick Sort, ale rekuruje tylko w jedną stronę — O(n) średnio!
+//
+// Algorytm (oparty na partition):
+// 1. Jeśli low == high, zwróć arr[low]
+// 2. Wylosuj pivot i wykonaj partition → dostaniesz indeks pi
+// 3. Pozycja k-tego elementu to k-1 (indeksowanie od 0):
+//    - Jeśli pi == k-1:  arr[pi] jest k-tym najmniejszym → zwróć arr[pi]
+//    - Jeśli pi  > k-1:  k-ty element jest w lewej części
+//                        → quickSelect(arr, low, pi-1, k)
+//    - Jeśli pi  < k-1:  k-ty element jest w prawej części
+//                        → quickSelect(arr, pi+1, high, k)
+//
+// Złożoność: O(n) średnio, O(n²) pesymistycznie (z losowym pivotem prawie zawsze O(n))
+//
+// Uwaga: funkcja MODYFIKUJE tablicę (przestawia elementy jak partition)
+//        Jeśli chcesz zachować oryginał, przekaż kopię.
+//
+int quickSelect(vector<int>& arr, int low, int high, int k) {
+    // UZUPEŁNIJ KOD
+    return -1; // zastąp poprawną implementacją
+}
+
+
+// ============================================================================
+// Funkcje pomocnicze — NIE modyfikuj
+// ============================================================================
+
+void printArr(const vector<int>& arr) {
+    cout << "[ ";
+    for (int x : arr) cout << x << " ";
+    cout << "]\n";
+}
+
+bool isSorted(const vector<int>& arr) {
+    for (int i = 1; i < (int)arr.size(); i++)
+        if (arr[i] < arr[i-1]) return false;
+    return true;
+}
+
+// ============================================================================
+// Testy — NIE modyfikuj tej sekcji
+// ============================================================================
+
+void test_header(const string& title) {
+    cout << "\n=== " << title << " ===\n";
+}
+
+int main() {
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 2: Quick Sort (pivot = ostatni)
+    // ------------------------------------------------------------------------
+    test_header("OCENA 2: Quick Sort (pivot = ostatni element)");
+
+    vector<int> q1 = {10, 7, 8, 9, 1, 5};
+    cout << "Przed: "; printArr(q1);
+    quickSort(q1, 0, (int)q1.size() - 1);
+    cout << "Po:    "; printArr(q1);
+    cout << "Posortowana? " << (isSorted(q1) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 5 7 8 9 10 ]
+    Posortowana? TAK
+    */
+
+    vector<int> q2 = {64, 34, 25, 12, 22, 11, 90};
+    cout << "\nPrzed: "; printArr(q2);
+    quickSort(q2, 0, (int)q2.size() - 1);
+    cout << "Po:    "; printArr(q2);
+    cout << "Posortowana? " << (isSorted(q2) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 11 12 22 25 34 64 90 ]
+    Posortowana? TAK
+    */
+
+    vector<int> q3 = {5};
+    quickSort(q3, 0, 0);
+    cout << "\nJeden element {5}: "; printArr(q3);
+    /*
+    Oczekiwany wynik: [ 5 ]
+    */
+
+    vector<int> q4 = {3, 3, 3, 3};
+    quickSort(q4, 0, (int)q4.size() - 1);
+    cout << "Same równe {3,3,3,3}: "; printArr(q4);
+    /*
+    Oczekiwany wynik: [ 3 3 3 3 ]
+    */
+
+    // Sprawdzenie partition (wydzielone)
+    cout << "\nTest partition:\n";
+    vector<int> ptest = {3, 6, 8, 10, 1, 2, 1};
+    int pi = partition(ptest, 0, (int)ptest.size() - 1);
+    cout << "partition({3,6,8,10,1,2,1}): pivot na indeksie " << pi
+         << ", wartość " << ptest[pi] << "\n";
+    cout << "Tablica po partition: "; printArr(ptest);
+    /*
+    Oczekiwany wynik (pivot=1, ostatni element):
+    pivot na indeksie 0 lub 1 (wartość 1)
+    Elementy przed pivotem <= 1, elementy za pivotem > 1
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 3: Merge Sort
+    // ------------------------------------------------------------------------
+    test_header("OCENA 3: Merge Sort");
+
+    vector<int> m1 = {38, 27, 43, 3, 9, 82, 10};
+    cout << "Przed: "; printArr(m1);
+    mergeSort(m1, 0, (int)m1.size() - 1);
+    cout << "Po:    "; printArr(m1);
+    cout << "Posortowana? " << (isSorted(m1) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 3 9 10 27 38 43 82 ]
+    Posortowana? TAK
+    */
+
+    vector<int> m2 = {5, 4, 3, 2, 1};
+    cout << "\nPrzed (malejący): "; printArr(m2);
+    mergeSort(m2, 0, (int)m2.size() - 1);
+    cout << "Po:               "; printArr(m2);
+    cout << "Posortowana? " << (isSorted(m2) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 2 3 4 5 ]
+    Posortowana? TAK
+    */
+
+    vector<int> m3 = {1, 2, 3, 4, 5};
+    cout << "\nPrzed (rosnący): "; printArr(m3);
+    mergeSort(m3, 0, (int)m3.size() - 1);
+    cout << "Po:              "; printArr(m3);
+    cout << "Posortowana? " << (isSorted(m3) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 2 3 4 5 ]
+    Posortowana? TAK
+    */
+
+    vector<int> m4 = {5, 5, 5, 5, 5};
+    mergeSort(m4, 0, (int)m4.size() - 1);
+    cout << "\nSame równe {5,5,5,5,5}: "; printArr(m4);
+    /*
+    Oczekiwany wynik: [ 5 5 5 5 5 ]
+    */
+
+    // Test merge (wydzielony)
+    cout << "\nTest merge:\n";
+    vector<int> mtest = {1, 3, 5, 2, 4, 6};
+    merge(mtest, 0, 2, 5);
+    cout << "merge({1,3,5 | 2,4,6}): "; printArr(mtest);
+    /*
+    Oczekiwany wynik: [ 1 2 3 4 5 6 ]
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 4: Quick Sort z losowym pivotem
+    // ------------------------------------------------------------------------
+    test_header("OCENA 4: Quick Sort z losowym pivotem");
+
+    // Przypadek pesymistyczny dla zwykłego QS: tablica posortowana rosnąco
+    vector<int> sorted_asc = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+    cout << "Posortowana rosnąco (pesymistyczny przypadek dla pivota=ostatni):\n";
+    cout << "Przed: "; printArr(sorted_asc);
+    quickSortRandom(sorted_asc, 0, (int)sorted_asc.size() - 1);
+    cout << "Po:    "; printArr(sorted_asc);
+    cout << "Posortowana? " << (isSorted(sorted_asc) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 2 3 4 5 6 7 8 9 10 ]
+    Posortowana? TAK
+    */
+
+    vector<int> sorted_desc = {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
+    cout << "\nPosortowana malejąco:\n";
+    cout << "Przed: "; printArr(sorted_desc);
+    quickSortRandom(sorted_desc, 0, (int)sorted_desc.size() - 1);
+    cout << "Po:    "; printArr(sorted_desc);
+    cout << "Posortowana? " << (isSorted(sorted_desc) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 2 3 4 5 6 7 8 9 10 ]
+    Posortowana? TAK
+    */
+
+    vector<int> dup = {5, 1, 5, 2, 5, 3, 5, 4, 5};
+    cout << "\nZ duplikatami: "; printArr(dup);
+    quickSortRandom(dup, 0, (int)dup.size() - 1);
+    cout << "Po:            "; printArr(dup);
+    cout << "Posortowana? " << (isSorted(dup) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 1 2 3 4 5 5 5 5 5 ]
+    Posortowana? TAK
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 5: Merge Sort z buforem pomocniczym
+    // ------------------------------------------------------------------------
+    test_header("OCENA 5: Merge Sort z buforem pomocniczym");
+
+    vector<int> opt1 = {38, 27, 43, 3, 9, 82, 10};
+    cout << "Przed: "; printArr(opt1);
+    mergeSortOpt(opt1);
+    cout << "Po:    "; printArr(opt1);
+    cout << "Posortowana? " << (isSorted(opt1) ? "TAK" : "NIE") << "\n";
+    /*
+    Oczekiwany wynik:
+    Po:    [ 3 9 10 27 38 43 82 ]
+    Posortowana? TAK
+    */
+
+    // Duże dane — sprawdź że nie ma nadmiarowych alokacji
+    vector<int> big(1000);
+    for (int i = 0; i < 1000; i++) big[i] = 1000 - i;  // malejący ciąg
+    mergeSortOpt(big);
+    cout << "\nDuże dane (1000 elementów malejących): ";
+    cout << "Posortowana? " << (isSorted(big) ? "TAK" : "NIE") << "\n";
+    cout << "Pierwsze 5: [ ";
+    for (int i = 0; i < 5; i++) cout << big[i] << " ";
+    cout << "...]\n";
+    cout << "Ostatnie 5: [ ... ";
+    for (int i = 995; i < 1000; i++) cout << big[i] << " ";
+    cout << "]\n";
+    /*
+    Oczekiwany wynik:
+    Posortowana? TAK
+    Pierwsze 5: [ 1 2 3 4 5 ...]
+    Ostatnie 5: [ ... 996 997 998 999 1000 ]
+    */
+
+    // ------------------------------------------------------------------------
+    // TESTY OCENA 6: QuickSelect — k-ty najmniejszy element
+    // ------------------------------------------------------------------------
+    test_header("OCENA 6: QuickSelect — k-ty najmniejszy element");
+
+    vector<int> ks1 = {7, 10, 4, 3, 20, 15};
+    cout << "Tablica: "; printArr(ks1);
+    vector<int> tmp1 = ks1;
+    cout << "k=3 (3-ci najmniejszy): " << quickSelect(tmp1, 0, (int)tmp1.size()-1, 3) << "\n";
+    /*
+    Oczekiwany wynik: 7
+    Posortowana tablica: [3, 4, 7, 10, 15, 20], 3-ci = 7
+    */
+
+    vector<int> ks2 = {12, 3, 5, 7, 4, 19, 26};
+    cout << "\nTablica: "; printArr(ks2);
+    vector<int> tmp2 = ks2;
+    cout << "k=1 (minimum):          " << quickSelect(tmp2, 0, (int)tmp2.size()-1, 1) << "\n";
+    tmp2 = ks2;
+    cout << "k=4 (mediana):          " << quickSelect(tmp2, 0, (int)tmp2.size()-1, 4) << "\n";
+    tmp2 = ks2;
+    cout << "k=7 (maksimum):         " << quickSelect(tmp2, 0, (int)tmp2.size()-1, 7) << "\n";
+    /*
+    Oczekiwany wynik:
+    Posortowana tablica: [3, 4, 5, 7, 12, 19, 26]
+    k=1: 3
+    k=4: 7
+    k=7: 26
+    */
+
+    vector<int> ks3 = {1, 1, 1, 1, 1};
+    cout << "\nSame równe {1,1,1,1,1}: ";
+    vector<int> tmp3 = ks3;
+    cout << "k=3: " << quickSelect(tmp3, 0, (int)tmp3.size()-1, 3) << "\n";
+    /*
+    Oczekiwany wynik: 1
+    */
+
+    return 0;
+}

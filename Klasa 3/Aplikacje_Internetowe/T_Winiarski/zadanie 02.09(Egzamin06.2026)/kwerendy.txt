@@ -1,0 +1,16 @@
+-- Zapytanie 1
+SELECT idObiekt, plik, nazwa FROM obiekty WHERE panstwo = 'Islandia';
+
+-- Zapytanie 2
+SELECT obiekty.plik, obiekty.nazwa, obiekty.nazwaCechy, obiekty.wartoscCechy, obiekty.opis, rodzaje.rodzaj
+FROM obiekty, rodzaje
+WHERE obiekty.idRodzaj = rodzaje.idRodzaj AND obiekty.idObiekt = 46;
+
+-- Zapytanie 3
+SELECT nazwa FROM obiekty WHERE panstwo = 'Islandia' AND idRodzaj = 10;
+
+-- Zapytanie 4
+SELECT rodzaje.rodzaj, COUNT(obiekty.idObiekt) AS 'Liczba obiektów'
+FROM rodzaje, obiekty
+WHERE rodzaje.idRodzaj = obiekty.idRodzaj
+GROUP BY rodzaje.rodzaj;

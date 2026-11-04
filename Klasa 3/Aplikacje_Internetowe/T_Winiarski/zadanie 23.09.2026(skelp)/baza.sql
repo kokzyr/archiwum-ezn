@@ -1,0 +1,16 @@
+CREATE DATABASE sklep;
+
+USE sklep;
+
+CREATE TABLE produkty (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nazwa VARCHAR(100) NOT NULL,
+    cena DECIMAL(10,2) NOT NULL
+);
+
+INSERT INTO produkty (nazwa, cena) VALUES
+('PRODUKT 1', 2.00),
+('PRODUKT 2', 3.00),
+('PRODUKT 3', 4.00),
+('PRODUKT 4', 5.00),
+('PRODUKT 5', 6.00);
