@@ -1,0 +1,91 @@
+Lp.                           Obszar                        Srednia                       Liczba kursow                 
+1                             Cebrenia                      srednia = 18.830769 [kg]      13                            
+2                             Amenthes                      srednia = 18.398214 [kg]      56                            
+3                             Noachis                       srednia = 20.261538 [kg]      91                            
+4                             Coprates                      srednia = 21.702632 [kg]      152                           
+5                             Ismenius_Lacus                srednia = 19.332500 [kg]      40                            
+6                             Mare_Boreum                   srednia = 20.128750 [kg]      80                            
+7                             Iapygia                       srednia = 19.362252 [kg]      302                           
+8                             Amazonis                      srednia = 19.651449 [kg]      138                           
+9                             Sinus_Sabaeus                 srednia = 20.698684 [kg]      76                            
+10                            Eridania                      srednia = 19.525000 [kg]      108                           
+11                            Arabia                        srednia = 19.547458 [kg]      59                            
+12                            Phoenicis_Lacus               srednia = 20.084252 [kg]      127                           
+13                            Oxia_Palus                    srednia = 22.430769 [kg]      13                            
+14                            Lunae_Palus                   srednia = 21.551852 [kg]      54                            
+15                            Memnonia                      srednia = 19.852885 [kg]      104                           
+16                            Tharsis                       srednia = 20.515021 [kg]      233                           
+17                            Elysium                       srednia = 18.587179 [kg]      39                            
+18                            Margaritifer_Sinus            srednia = 21.488000 [kg]      25                            
+19                            Mare_Acidalium                srednia = 19.109375 [kg]      64                            
+20                            Aeolis                        srednia = 20.923256 [kg]      43                            
+21                            Argyre                        srednia = 18.451613 [kg]      31                            
+22                            Syrtis_Major                  srednia = 20.065385 [kg]      26                            
+23                            Arcadia                       srednia = 19.152830 [kg]      53                            
+24                            Casius                        srednia = 19.838000 [kg]      50                            
+25                            Thaumasia                     srednia = 17.835714 [kg]      14                            
+26                            Mare_Australe                 srednia = 23.428571 [kg]      14                            
+27                            Diacria                       srednia = 19.720000 [kg]      15                            
+28                            Hellas                        srednia = 19.113333 [kg]      15                            
+29                            Mare_Tyrrhenum                srednia = 22.371429 [kg]      14                            
+30                            Phaethontis                   srednia = 21.426087 [kg]      23                            
+
+---------------------------------------------------------------------------------------------
+Wynik               Obszar                        Srednia             
+Najmniejsza         Thaumasia                     17.835714 kg        
+Najwieksza          Mare_Australe                 23.428571 kg        
+---------------------------------------------------------------------------------------------
+
+Srednia: 20.0281 kg
+5% sredniej: 1.0014 kg
+10% sredniej: 2.00281 kg
+
+Obszary w granicy +/- 5% od sredniej:
+Obszar                        Roznica od sredniej           Srednia obszaru               
+Noachis                       0.233450 kg                   20.261538 kg                  
+Ismenius_Lacus                -0.695589 kg                  19.332500 kg                  
+Mare_Boreum                   0.100661 kg                   20.128750 kg                  
+Iapygia                       -0.665837 kg                  19.362252 kg                  
+Amazonis                      -0.376640 kg                  19.651449 kg                  
+Sinus_Sabaeus                 0.670595 kg                   20.698684 kg                  
+Eridania                      -0.503089 kg                  19.525000 kg                  
+Arabia                        -0.480631 kg                  19.547458 kg                  
+Phoenicis_Lacus               0.056163 kg                   20.084252 kg                  
+Memnonia                      -0.175204 kg                  19.852885 kg                  
+Tharsis                       0.486933 kg                   20.515021 kg                  
+Mare_Acidalium                -0.918714 kg                  19.109375 kg                  
+Aeolis                        0.895167 kg                   20.923256 kg                  
+Syrtis_Major                  0.037296 kg                   20.065385 kg                  
+Arcadia                       -0.875259 kg                  19.152830 kg                  
+Casius                        -0.190089 kg                  19.838000 kg                  
+Diacria                       -0.308089 kg                  19.720000 kg                  
+Hellas                        -0.914755 kg                  19.113333 kg                  
+
+Obszary w granicy +/- 10% od sredniej:
+Obszar                        Roznica od sredniej           Srednia obszaru               
+Cebrenia                      -1.197320 kg                  18.830769 kg                  
+Amenthes                      -1.629875 kg                  18.398214 kg                  
+Noachis                       0.233450 kg                   20.261538 kg                  
+Coprates                      1.674543 kg                   21.702632 kg                  
+Ismenius_Lacus                -0.695589 kg                  19.332500 kg                  
+Mare_Boreum                   0.100661 kg                   20.128750 kg                  
+Iapygia                       -0.665837 kg                  19.362252 kg                  
+Amazonis                      -0.376640 kg                  19.651449 kg                  
+Sinus_Sabaeus                 0.670595 kg                   20.698684 kg                  
+Eridania                      -0.503089 kg                  19.525000 kg                  
+Arabia                        -0.480631 kg                  19.547458 kg                  
+Phoenicis_Lacus               0.056163 kg                   20.084252 kg                  
+Lunae_Palus                   1.523763 kg                   21.551852 kg                  
+Memnonia                      -0.175204 kg                  19.852885 kg                  
+Tharsis                       0.486933 kg                   20.515021 kg                  
+Elysium                       -1.440909 kg                  18.587179 kg                  
+Margaritifer_Sinus            1.459911 kg                   21.488000 kg                  
+Mare_Acidalium                -0.918714 kg                  19.109375 kg                  
+Aeolis                        0.895167 kg                   20.923256 kg                  
+Argyre                        -1.576476 kg                  18.451613 kg                  
+Syrtis_Major                  0.037296 kg                   20.065385 kg                  
+Arcadia                       -0.875259 kg                  19.152830 kg                  
+Casius                        -0.190089 kg                  19.838000 kg                  
+Diacria                       -0.308089 kg                  19.720000 kg                  
+Hellas                        -0.914755 kg                  19.113333 kg                  
+Phaethontis                   1.397998 kg                   21.426087 kg                  

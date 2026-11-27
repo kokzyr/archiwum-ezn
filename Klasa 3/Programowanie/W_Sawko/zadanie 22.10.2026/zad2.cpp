@@ -1,205 +1,249 @@
+
 #include <iostream>
 #include <fstream>
 #include <string>
-#include <map>
 #include <vector>
 
 using namespace std;
 
-double StringToDouble(string tekst){
-    double wynik = 0.0;
-    double bylPrzecinek = false;
-    double dzielnik= 10.0;
-    for(int i = 0; i < tekst.length(); i++){
-        if(tekst[i] == '.'){
-            bylPrzecinek = true;
-        }   else {
+double zamienLiczbe(string tekst) {
+    double wynik = 0;
+    double miejsce = 1;
+    bool przecinek = false;
+
+    for (int i = 0; i < tekst.length(); i++) {
+        if (tekst[i] == '.') {
+            przecinek = true;
+        }
+        else {
             int cyfra = tekst[i] - '0';
-            if(bylPrzecinek == false) {
+
+            if (przecinek == false) {
                 wynik = wynik * 10 + cyfra;
-            }   else{
-                wynik = wynik + cyfra / dzielnik;
-                dzielnik = dzielnik * 10.0;
+            }
+            else {
+                miejsce = miejsce / 10;
+                wynik = wynik + cyfra * miejsce;
             }
         }
     }
+
     return wynik;
 }
 
-void wypiszKolumne(ostream& plik, const string& tekst, int szerokosc) {
-    int dlugosc = 0;
-
-    for (char znak : tekst) {
-        plik << znak;
-        cout << znak;
-        dlugosc++;
+void zmienNaKropke(string &tekst) {
+    for (int i = 0; i < tekst.length(); i++) {
+        if (tekst[i] == ',') {
+            tekst[i] = '.';
+        }
     }
+}
 
-    while (dlugosc < szerokosc) {
-        plik << ' ';
-        cout << ' ';
-        dlugosc++;
+void kolumna(ostream &plik, string tekst, int szerokosc) {
+    plik << tekst;
+    cout << tekst;
+
+    for (int i = tekst.length(); i < szerokosc; i++) {
+        plik << " ";
+        cout << " ";
     }
 }
 
 int main() {
-    ifstream pDaneTxt("martianeum_.txt");
-    if (!pDaneTxt.is_open()) { cout << "BŁĄD: Nie można otworzyć pliku!\n"; return 1; }
+    ifstream dane("martianeum_.txt");
     ofstream wynik("wynik.txt");
-    if (!wynik.is_open()) { cout << "BŁĄD: Nie można otworzyć pliku wynikowego!\n"; return 1; }
 
-    vector<string> obszary;
-    vector<double> sumyMas;
-    vector<int> ileKursow;
-    string naglowek = "",
-           data = "",
-           obszar = "",
-           masaTekst = "",
-           ZawartoscTekst = "";
-    double masa = 0;
-    int iter = 0;
-
-    getline(pDaneTxt, naglowek);
-
-    while(pDaneTxt >> data >> obszar >> masaTekst >> ZawartoscTekst) {
-        for(int i = 0 ; i < masaTekst.length(); i++){
-            if(masaTekst[i] == ',') masaTekst[i] = '.';
-        }
-
-        masa = StringToDouble(masaTekst);
-        int indeks = 0;
-
-        while (indeks < obszary.size() && obszary[indeks] != obszar) {
-            indeks++;
-        }
-
-        if (indeks == obszary.size()) {
-            obszary.push_back(obszar);
-            sumyMas.push_back(0);
-            ileKursow.push_back(0);
-        }
-
-        sumyMas[indeks] += masa;
-        ileKursow[indeks]++;
+    if (!dane.is_open() || !wynik.is_open()) {
+        cout << "Blad otwarcia pliku!";
+        return 1;
     }
 
-    double najmniejszaSrednia = 0;
-    double najwiekszaSrednia = 0;
-    string najlepszyObszar = "";
-    string najlepszyObszarNajwieksza = "";
-    bool znaleziono = false;
+    vector<string> nazwy;
+    vector<double> masy;
+    vector<int> ilosci;
 
-    wypiszKolumne(wynik, "Lp.", 30);
-    wypiszKolumne(wynik, "Obszar", 30);
-    wypiszKolumne(wynik, "Srednia", 30);
-    wypiszKolumne(wynik, "Liczba kursow", 30);
+    string naglowek;
+    string data, obszar, masaTekst, zawartosc;
+
+    getline(dane, naglowek);
+
+    while (dane >> data >> obszar >> masaTekst >> zawartosc) {
+
+        zmienNaKropke(masaTekst);
+
+        double masa = zamienLiczbe(masaTekst);
+
+        int pozycja = -1;
+
+        for (int i = 0; i < nazwy.size(); i++) {
+            if (nazwy[i] == obszar) {
+                pozycja = i;
+                break;
+            }
+        }
+
+        if (pozycja == -1) {
+            nazwy.push_back(obszar);
+            masy.push_back(0);
+            ilosci.push_back(0);
+
+            pozycja = nazwy.size() - 1;
+        }
+
+        masy[pozycja] += masa;
+        ilosci[pozycja]++;
+    }
+
+    double minSrednia = 0;
+    double maxSrednia = 0;
+
+    string minObszar, maxObszar;
+
+    bool pierwszy = true;
+
+    kolumna(wynik, "Lp.", 30);
+    kolumna(wynik, "Obszar", 30);
+    kolumna(wynik, "Srednia", 30);
+    kolumna(wynik, "Liczba kursow", 30);
+
     cout << endl;
     wynik << endl;
 
-    for(int i = 0; i < obszary.size(); i++) {
-        string obszar = obszary[i];
-        double suma = sumyMas[i];
-        int liczba = ileKursow[i];
-        double srednia = suma / liczba;
-        string sredniaTekst = "srednia = " + to_string(srednia) + " [kg]";
+    for (int i = 0; i < nazwy.size(); i++) {
 
-        iter++;
-        wypiszKolumne(wynik, to_string(iter), 30);
-        wypiszKolumne(wynik, obszar, 30);
-        wypiszKolumne(wynik, sredniaTekst, 30);
-        wypiszKolumne(wynik, to_string(liczba), 30);
+        double srednia = masy[i] / ilosci[i];
+
+        kolumna(wynik, to_string(i + 1), 30);
+        kolumna(wynik, nazwy[i], 30);
+        kolumna(wynik, "srednia = " + to_string(srednia) + " [kg]", 30);
+        kolumna(wynik, to_string(ilosci[i]), 30);
+
         cout << endl;
         wynik << endl;
 
-        if(!znaleziono || srednia < najmniejszaSrednia) {
-            znaleziono = true;
-            najmniejszaSrednia = srednia;
-            najlepszyObszar = obszar;
+        if (pierwszy || srednia < minSrednia) {
+            minSrednia = srednia;
+            minObszar = nazwy[i];
         }
-        if(srednia > najwiekszaSrednia) {
-            najwiekszaSrednia = srednia;
-            najlepszyObszarNajwieksza = obszar;
+
+        if (pierwszy || srednia > maxSrednia) {
+            maxSrednia = srednia;
+            maxObszar = nazwy[i];
         }
+
+        pierwszy = false;
     }
 
-    cout << endl << "---------------------------------------------------------------------------------------------" << endl;
-    wynik << endl << "---------------------------------------------------------------------------------------------" << endl;
+    cout << endl;
+    wynik << endl;
 
-    wypiszKolumne(wynik, "Wynik", 20);
-    wypiszKolumne(wynik, "Obszar", 30);
-    wypiszKolumne(wynik, "Srednia", 20);
-    cout << '\n';
-    wynik << '\n';
+    cout << "---------------------------------------------------------------------------------------------" << endl;
+    wynik << "---------------------------------------------------------------------------------------------" << endl;
 
-    wypiszKolumne(wynik, "Najmniejsza", 20);
-    wypiszKolumne(wynik, najlepszyObszar, 30);
-    wypiszKolumne(wynik, to_string(najmniejszaSrednia) + " kg", 20);
-    cout << '\n';
-    wynik << '\n';
+    kolumna(wynik, "Wynik", 20);
+    kolumna(wynik, "Obszar", 30);
+    kolumna(wynik, "Srednia", 20);
 
-    wypiszKolumne(wynik, "Najwieksza", 20);
-    wypiszKolumne(wynik, najlepszyObszarNajwieksza, 30);
-    wypiszKolumne(wynik, to_string(najwiekszaSrednia) + " kg", 20);
-    cout << '\n';
-    wynik << '\n';
+    cout << endl;
+    wynik << endl;
 
-    cout << endl << "---------------------------------------------------------------------------------------------" << endl;
-    wynik << endl << "---------------------------------------------------------------------------------------------" << endl;
+    kolumna(wynik, "Najmniejsza", 20);
+    kolumna(wynik, minObszar, 30);
+    kolumna(wynik, to_string(minSrednia) + " kg", 20);
 
-    double sumaMasWszystkichKursow = 0;
-    int liczbaWszystkichKursow = 0;
-    for(int i = 0; i < obszary.size(); i++) {
-        sumaMasWszystkichKursow += sumyMas[i];
-        liczbaWszystkichKursow += ileKursow[i];
+    cout << endl;
+    wynik << endl;
+
+    kolumna(wynik, "Najwieksza", 20);
+    kolumna(wynik, maxObszar, 30);
+    kolumna(wynik, to_string(maxSrednia) + " kg", 20);
+
+    cout << endl;
+    wynik << endl;
+
+    cout << "---------------------------------------------------------------------------------------------" << endl;
+    wynik << "---------------------------------------------------------------------------------------------" << endl;
+
+    double sumaWszystkich = 0;
+    int liczbaKursow = 0;
+
+    for (int i = 0; i < nazwy.size(); i++) {
+        sumaWszystkich += masy[i];
+        liczbaKursow += ilosci[i];
     }
 
-    double srednia = sumaMasWszystkichKursow / liczbaWszystkichKursow;
-    double procent5 = srednia * 0.05;
-    double procent10 = srednia * 0.10;
+    double sredniaCalkowita = sumaWszystkich / liczbaKursow;
 
-    cout << endl << "Średnia: " << srednia << " kg" << endl;
-    wynik << endl << "Średnia: " << srednia << " kg" << endl;
-    cout << "5% średniej: " << procent5 << " kg" << endl;
-    wynik << "5% średniej: " << procent5 << " kg" << endl;
-    cout << "10% średniej: " << procent10 << " kg" << endl;
-    wynik << "10% średniej: " << procent10 << " kg" << endl;
+    double granica5 = sredniaCalkowita * 0.05;
+    double granica10 = sredniaCalkowita * 0.10;
+
+    cout << endl << "Srednia: " << sredniaCalkowita << " kg" << endl;
+    wynik << endl << "Srednia: " << sredniaCalkowita << " kg" << endl;
+
+    cout << "5% sredniej: " << granica5 << " kg" << endl;
+    wynik << "5% sredniej: " << granica5 << " kg" << endl;
+
+    cout << "10% sredniej: " << granica10 << " kg" << endl;
+    wynik << "10% sredniej: " << granica10 << " kg" << endl;
+
+    // Obszary w granicy 5%
 
     cout << endl << "Obszary w granicy +/- 5% od sredniej:" << endl;
     wynik << endl << "Obszary w granicy +/- 5% od sredniej:" << endl;
-    wypiszKolumne(wynik, "Obszar", 30);
-    wypiszKolumne(wynik, "Roznica od sredniej", 30);
-    wypiszKolumne(wynik, "Srednia obszaru", 30);
+
+    kolumna(wynik, "Obszar", 30);
+    kolumna(wynik, "Roznica od sredniej", 30);
+    kolumna(wynik, "Srednia obszaru", 30);
+
     cout << endl;
     wynik << endl;
-    for(int i = 0; i < obszary.size(); i++) {
-        double sredniaObszaru = sumyMas[i] / ileKursow[i];
-        double roznica = sredniaObszaru - srednia;
-        if(roznica >= -procent5 && roznica <= procent5) {
-            wypiszKolumne(wynik, obszary[i], 30);
-            wypiszKolumne(wynik, to_string(roznica) + " kg", 30);
-            wypiszKolumne(wynik, to_string(sredniaObszaru) + " kg", 30);
+
+    for (int i = 0; i < nazwy.size(); i++) {
+
+        double sredniaObszaru = masy[i] / ilosci[i];
+        double roznica = sredniaObszaru - sredniaCalkowita;
+
+        if (roznica >= -granica5 && roznica <= granica5) {
+            kolumna(wynik, nazwy[i], 30);
+            kolumna(wynik, to_string(roznica) + " kg", 30);
+            kolumna(wynik, to_string(sredniaObszaru) + " kg", 30);
+
             cout << endl;
             wynik << endl;
         }
     }
 
+    // Obszary w granicy 10%
+
     cout << endl << "Obszary w granicy +/- 10% od sredniej:" << endl;
     wynik << endl << "Obszary w granicy +/- 10% od sredniej:" << endl;
-    wypiszKolumne(wynik, "Obszar", 30);
-    wypiszKolumne(wynik, "Roznica od sredniej", 30);
-    wypiszKolumne(wynik, "Srednia obszaru", 30);
+
+    kolumna(wynik, "Obszar", 30);
+    kolumna(wynik, "Roznica od sredniej", 30);
+    kolumna(wynik, "Srednia obszaru", 30);
+
     cout << endl;
     wynik << endl;
-    for(int i = 0; i < obszary.size(); i++) {
-        double sredniaObszaru = sumyMas[i] / ileKursow[i];
-        double roznica = sredniaObszaru - srednia;
-        if(roznica >= -procent10 && roznica <= procent10) {
-            wypiszKolumne(wynik, obszary[i], 30);
-            wypiszKolumne(wynik, to_string(roznica) + " kg", 30);
-            wypiszKolumne(wynik, to_string(sredniaObszaru) + " kg", 30);
+
+    for (int i = 0; i < nazwy.size(); i++) {
+
+        double sredniaObszaru = masy[i] / ilosci[i];
+        double roznica = sredniaObszaru - sredniaCalkowita;
+
+        if (roznica >= -granica10 && roznica <= granica10) {
+            kolumna(wynik, nazwy[i], 30);
+            kolumna(wynik, to_string(roznica) + " kg", 30);
+            kolumna(wynik, to_string(sredniaObszaru) + " kg", 30);
+
             cout << endl;
             wynik << endl;
         }
     }
+
+    dane.close();
+    wynik.close();
+
+    cout << endl << "Gotowe. Wyniki zapisano do pliku wynik.txt";
+
     return 0;
 }

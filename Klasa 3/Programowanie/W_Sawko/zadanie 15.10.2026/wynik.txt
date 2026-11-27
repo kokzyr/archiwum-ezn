@@ -1,0 +1,3 @@
+Zadanie 6.1
+Suma mas: 41498.2
+Suma mas Martian: 3092.29
