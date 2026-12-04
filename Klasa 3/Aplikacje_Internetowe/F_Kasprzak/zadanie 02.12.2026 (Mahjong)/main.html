@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahjong</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div id="naglowek">
+    <h1>Mahjong</h1>
+  </div>
+
+  <div id="zawartosc">
+    <div id="kolumna-lewa">
+      <div id="opis-gry">
+        <p>
+          Mahjong (madżong) to tradycyjna gra stolikowa wywodząca się z Chin, zazwyczaj dla czterech graczy, rozgrywana
+          za pomocą zestawu 144 kamieni (płytek). W internecie pod tą nazwą najczęściej kryją się jednoosobowe
+          łamigłówki polegające na usuwaniu par płytek z planszy.
+        </p>
+        <h3>Główne rodzaje:</h3>
+        <ul>
+          <li>Tradycyjny mahjong (np. chiński, riichi): gra towarzyska i strategiczna dla 4 osób, zbliżona mechaniką do
+            remika, w której zbiera się układy (zestawy i parę).</li>
+          <li>Mahjong Solitaire (pasjans): gra dla jednej osoby – z ułożonych warstwowo płytek zdejmuje się pary
+            identycznych kamieni.</li>
+          <li>Mahjong Connect: wariant jednoosobowy na płaskiej planszy, gdzie parę płytek łączy się linią łamaną
+            maksymalnie dwa razy.</li>
+          <li>Mahjong 3D: układanka przestrzenna, w której obracasz bryłę z kamieni, by dopasowywać pary.</li>
+        </ul>
+      </div>
+
+      <div id="modul-plytek" class="panel-plytek">
+        <div class="zakladki-plytek">
+          <button type="button" class="przycisk-zakladki aktywny" data-cel="zakladka-szczesliwa">Szczęśliwa
+            płytka</button>
+          <button type="button" class="przycisk-zakladki" data-cel="zakladka-tlumacz">Tłumacz cyfr (1–9)</button>
+        </div>
+
+        <div id="zakladka-szczesliwa" class="tresc-zakladki aktywny">
+          <h3>Twoja płytka na dziś</h3>
+          <div id="ikona-plytki" class="podglad-plytki">🀄</div>
+          <div id="nazwa-plytki" class="nazwa-plytki">Czerwony Smok (Zhong)</div>
+          <p id="opis-plytki" class="opis-plytki">Kliknij przycisk, aby wylosować swój kamień i poznać jego znaczenie.
+          </p>
+          <button type="button" id="przycisk-losuj" class="przycisk-glowny">Wylosuj kamień</button>
+        </div>
+
+        <div id="zakladka-tlumacz" class="tresc-zakladki">
+          <h3>Poznaj kamienie: Znaki</h3>
+          <p>Wybierz cyfrę, aby zobaczyć ją na płytce:</p>
+
+          <div class="przyciski-cyfr">
+            <button type="button" class="przycisk-cyfry aktywny" data-cyfra="1">1</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="2">2</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="3">3</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="4">4</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="5">5</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="6">6</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="7">7</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="8">8</button>
+            <button type="button" class="przycisk-cyfry" data-cyfra="9">9</button>
+          </div>
+
+          <div id="plytka-cyfry" class="podglad-plytki">🀇</div>
+          <div id="etykieta-cyfry" class="nazwa-plytki">1 Znak (一萬 - Yī Wàn)</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="kolumna-prawa">
+      <h2>Wygląd Gry</h2>
+      <div id="podglad-gry">
+        <img src="mahjong.jpeg" alt="Mahjong" title="Mahjong" />
+        <a href="https://gra-mahjong.pl/" target="_blank" rel="noopener noreferrer" class="link-gry">ZAGRAJ W
+          MAHJONG</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="stopka">
+    <p>Stronę wykonał: Jakub Kozyra</p>
+  </div>
+</body>
+
+</html>

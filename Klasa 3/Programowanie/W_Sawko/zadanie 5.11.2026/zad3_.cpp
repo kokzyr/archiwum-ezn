@@ -57,11 +57,49 @@ long long przestaw_liczby_nierekurencyjnie(long long n)
     return w;
 }
 
+// wersja 3
+string przestaw_znaki_rekurencyjnie(string s)
+{
+    liczbywywolanGlob3++;
+    string w = "";
+    if (s.length() >= 2)
+    {
+        w += s[1];
+        w += s[0];
+        w += przestaw_znaki_rekurencyjnie(s.substr(2));
+    }
+    else if (s.length() == 1)
+    {
+        w += s[0];
+    }
+    return w;
+}
+
+// wersja 4
+string przestaw_znaki_nierekurencyjnie(string s)
+{
+    string w = "";
+    for (size_t i = 0; i < s.length(); i += 2)
+    {
+        if (i + 1 < s.length())
+        {
+            w += s[i + 1];
+            w += s[i];
+        }
+        else
+        {
+            w += s[i];
+        }
+        liczbywywolanGlob4++;
+    }
+    return w;
+}
+
 int main()
 {
-    //---------------------------------------------------------Rekkurencyjnie Liczby---------------------------------------------------------
+    // Rekkurencyjnie Liczby
     long long n1;
-    cout << "Funkcja Przestaw_liczby_rekurencyjnie() ------------------------------------------------------------------------------------------------\n";
+    cout << "Funkcja Przestaw_liczby_rekurencyjnie() \n";
     cout << "Podaj argument funkcji: ";
     cin >> n1;
 
@@ -70,15 +108,37 @@ int main()
     cout << "Liczba wywołan: " << liczbywywolanGlob1 << endl
          << endl;
 
-    //---------------------------------------------------------Nie Rekkurencyjnie Liczby---------------------------------------------------------
+    // Nie Rekkurencyjnie Liczby
     long long n2;
-    cout << "Funkcja Przestaw_liczby_nierekurencyjnie() ---------------------------------------------------------------------------------------------\n";
+    cout << "Funkcja Przestaw_liczby_nierekurencyjnie() \n";
     cout << "Podaj argument funkcji: ";
     cin >> n2;
 
     long long wynik2 = przestaw_liczby_nierekurencyjnie(n2);
     cout << "Wynik funkcji: " << wynik2 << endl;
     cout << "Liczba wywołan: " << liczbywywolanGlob2 << endl
+         << endl;
+
+    // Rekkurencyjnie Znaki
+    string s3;
+    cout << "Funkcja Przestaw_znaki_rekurencyjnie() \n";
+    cout << "Podaj argument funkcji: ";
+    cin >> s3;
+
+    string wynik3 = przestaw_znaki_rekurencyjnie(s3);
+    cout << "Wynik funkcji: " << wynik3 << endl;
+    cout << "Liczba wywołan: " << liczbywywolanGlob3 << endl
+         << endl;
+
+    // Nie Rekkurencyjnie Znaki
+    string s4;
+    cout << "Funkcja Przestaw_znaki_nierekurencyjnie() \n";
+    cout << "Podaj argument funkcji: ";
+    cin >> s4;
+
+    string wynik4 = przestaw_znaki_nierekurencyjnie(s4);
+    cout << "Wynik funkcji: " << wynik4 << endl;
+    cout << "Liczba wywołan: " << liczbywywolanGlob4 << endl
          << endl;
 
     return 0;
